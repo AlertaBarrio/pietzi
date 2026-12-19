@@ -785,7 +785,7 @@ header .right .dot{background:#E50920!important}
 </style>
 
 <body>
-<header><div class="wrap nav"><a class="brand" href="#inicio" aria-label="PIETZI"><img src="assets/pietzi-logo-transparent.webp" alt="PIETZI"></a><div class="right"><button aria-label="Notificaciones" onclick="toast('Notificaciones PIETZI')">♧<i class="dot"></i></button></div></div></header>
+<header><div class="wrap nav"><a class="brand" href="#inicio" aria-label="PIETZI"><img src="assets/pietzi-logo-transparent.webp" alt="PIETZI"></a><div class="right"><button aria-label="Notificaciones" onclick="toast('Notificaciones PIETZI')">♧<i class="dot"></i></button><a class="profile-edge" href="#mi-garaje" aria-label="Perfil y Mi Garaje" title="Perfil"><span class="profile-avatar">♙</span><small>Perfil</small></a></div></div></header>
 
 <main><div class="social-shell" id="inicio">
 <section class="search-dock" id="buscador"><div class="search-caption">ENCUENTRA TU REPUESTO EN PIETZI</div><div class="search-line"><span class="search-glass">⌕</span><input id="search" placeholder="¿Qué repuesto buscas? Ej. alternador Honda CR-V"><button onclick="searchParts()">Buscar</button></div><button class="quote-shortcut" onclick="openQuote()">＋ Cotización en vivo <span>Recibe ofertas y elige tu tienda</span></button></section>
@@ -830,7 +830,7 @@ header .right .dot{background:#E50920!important}
 <a class="active" href="#inicio"><i>⌂</i>Inicio</a>
 <a href="#" onclick="openQuote();return false"><i>＋</i>Cotizar</a>
 <a href="#comparar"><i>⇄</i>Comparar</a>
-<a href="#mi-garaje"><i>▣</i>Mi Garaje</a>
+<a href="#repuestos"><i>⚙</i>Repuestos</a>
 <a href="#favoritos"><i>♡</i>Favoritos</a>
 </nav>
 <div class="backdrop" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><section class="modal"><div class="modal-head"><h2 id="modalTitle">Solicita tu repuesto</h2><button class="close" onclick="closeQuote()">×</button></div><div class="modal-body"><div class="steps"><span class="step on" id="st1"></span><span class="step" id="st2"></span><span class="step" id="st3"></span></div>
@@ -954,7 +954,35 @@ function toggleFavorite(btn){const card=btn.closest('.social-post');if(!card)ret
 function renderFavorites(){const el=document.getElementById('favorite-list');if(!el)return;const a=pietziRead(PIETZI_KEYS.favorites);el.innerHTML=a.length?a.map((v,i)=>'<div class="saved-item">'+(v.img?'<img class="saved-thumb" src="'+v.img+'" alt="">':'')+'<div><b>'+pietziEsc(v.title)+'</b><small>'+pietziEsc(v.desc)+'</small></div><button onclick="removeFavorite('+i+')">×</button></div>').join(''):'<div class="compare-empty"><span>♡</span><b>Aún no tienes favoritos</b><small>Guarda una publicación para verla aquí.</small></div>'}
 function removeFavorite(i){const a=pietziRead(PIETZI_KEYS.favorites);a.splice(i,1);pietziWrite(PIETZI_KEYS.favorites,a);renderFavorites()}
 document.addEventListener('DOMContentLoaded',()=>{renderGarage();renderFavorites()});
-</script></body></html>
+</script><style id="pietzi-user-profile-navy-fix">
+:root{--pietzi-deep:#06152b;--pietzi-deeper:#041126;--pietzi-red:#e50920}
+header{background:linear-gradient(112deg,#030d1e 0%,#061a35 52%,#0a2850 100%)!important;border-bottom:1px solid rgba(92,151,210,.34)!important;box-shadow:0 8px 28px rgba(2,12,28,.34)!important}
+header:after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:linear-gradient(90deg,transparent,rgba(93,157,220,.6),transparent)}
+header .brand{width:245px!important;display:flex!important;align-items:center!important;overflow:visible!important}
+header .brand img{display:block!important;visibility:visible!important;opacity:1!important;width:230px!important;height:auto!important;max-width:100%!important;max-height:58px!important;object-fit:contain!important;object-position:left center!important;background:transparent!important;border:0!important;padding:0!important;margin:0!important}
+header .brand:before,header .brand:after{content:none!important;display:none!important}
+header .right{display:flex!important;align-items:center!important;gap:12px!important;margin-left:auto!important}
+header .right button{color:#f6f9ff!important;background:rgba(255,255,255,.09)!important;border:1px solid rgba(255,255,255,.16)!important}
+.profile-edge{display:flex!important;align-items:center!important;gap:6px!important;color:#f4f7fb!important;text-decoration:none!important;padding:5px 9px!important;border-radius:12px!important;border:1px solid rgba(255,255,255,.16)!important;background:rgba(255,255,255,.07)!important}
+.profile-edge .profile-avatar{width:29px;height:29px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(145deg,#dce7f5,#91a9c5);color:#102b4b;font-size:19px}
+.profile-edge small{font-size:10px;font-weight:800;letter-spacing:.04em}
+.quote-shortcut,.primary-action{background:#111820!important;color:#fff!important;border:1px solid #303b48!important;box-shadow:0 7px 19px rgba(6,17,31,.2)!important}
+.quote-shortcut:hover,.primary-action:hover{background:#050b12!important;transform:translateY(-1px)}
+.search-line button,.btn.red,.quote-banner button,.seller .btn{background:linear-gradient(115deg,#e50920,#bd0b20)!important;color:#fff!important;border:1px solid #f34a59!important;box-shadow:0 4px 12px rgba(229,9,32,.19)!important}
+.search-line button:hover,.btn.red:hover,.quote-banner button:hover,.seller .btn:hover{background:#a9071b!important}
+.reel-filters button.on,.feed-tabs button.selected{background:#e50920!important;border-color:#e50920!important;color:#fff!important}
+.mobilebar{grid-template-columns:repeat(5,1fr)!important;background:rgba(255,255,255,.97)!important}
+.mobilebar a.active,.mobilebar a.active i{color:#e50920!important}
+@media(max-width:650px){
+ header,header .wrap.nav{height:76px!important;min-height:76px!important}
+ header .brand{width:190px!important}
+ header .brand img{width:180px!important;max-height:52px!important}
+ header .right{gap:7px!important}
+ .profile-edge{padding:4px 6px!important;gap:4px!important}
+ .profile-edge .profile-avatar{width:27px;height:27px}
+ .profile-edge small{font-size:9px}
+}
+</style></body></html>
 <style>
 
 /* PIETZI visual refresh: vivid premium palette + horizontal social Reels rail */
