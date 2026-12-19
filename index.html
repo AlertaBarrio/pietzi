@@ -785,7 +785,7 @@ header .right .dot{background:#E50920!important}
 </style>
 
 <body>
-<header><div class="wrap nav"><a class="brand" href="#inicio" aria-label="PIETZI"><img src="assets/pietzi-logo-transparent.webp" alt="PIETZI"></a><div class="right"><button aria-label="Notificaciones" onclick="toast('Notificaciones PIETZI')">♧<i class="dot"></i></button><a class="profile-edge" href="#mi-garaje" aria-label="Perfil y Mi Garaje" title="Perfil"><span class="profile-avatar">♙</span><small>Perfil</small></a></div></div></header>
+<header><div class="wrap nav"><a class="brand" href="#inicio" aria-label="PIETZI"><img src="assets/pietzi-logo-transparent.webp" alt="PIETZI"></a><div class="right"><button aria-label="Notificaciones" onclick="toast('Notificaciones PIETZI')">♧<i class="dot"></i></button></div></div></header>
 
 <main><div class="social-shell" id="inicio">
 <section class="search-dock" id="buscador"><div class="search-caption">ENCUENTRA TU REPUESTO EN PIETZI</div><div class="search-line"><span class="search-glass">⌕</span><input id="search" placeholder="¿Qué repuesto buscas? Ej. alternador Honda CR-V"><button onclick="searchParts()">Buscar</button></div><button class="quote-shortcut" onclick="openQuote()">＋ Cotización en vivo <span>Recibe ofertas y elige tu tienda</span></button></section>
@@ -830,8 +830,8 @@ header .right .dot{background:#E50920!important}
 <a class="active" href="#inicio"><i>⌂</i>Inicio</a>
 <a href="#" onclick="openQuote();return false"><i>＋</i>Cotizar</a>
 <a href="#comparar"><i>⇄</i>Comparar</a>
-<a href="#repuestos"><i>⚙</i>Repuestos</a>
 <a href="#favoritos"><i>♡</i>Favoritos</a>
+<a href="#mi-garaje"><i>♙</i>Mi Garaje</a>
 </nav>
 <div class="backdrop" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><section class="modal"><div class="modal-head"><h2 id="modalTitle">Solicita tu repuesto</h2><button class="close" onclick="closeQuote()">×</button></div><div class="modal-body"><div class="steps"><span class="step on" id="st1"></span><span class="step" id="st2"></span><span class="step" id="st3"></span></div>
 <div id="formView"><p style="font-size:10px;color:#748092;margin:0 0 13px">PIETZI distribuirá tu solicitud a vendedores pertinentes para que puedan responderte con sus ofertas.</p><div class="grid"><div class="field"><label>Vehículo</label><input id="vehicle" placeholder="Ej. Honda CR-V 2018"></div><div class="field"><label>Repuesto *</label><input id="partName" placeholder="Ej. Alternador"></div><div class="field"><label>Número OEM (opcional)</label><input placeholder="Referencia de la pieza"></div><div class="field"><label>Condición aceptada</label><select><option>Nueva o usada</option><option>Solo nueva</option><option>Usada en buen estado</option><option>Reconstruida</option></select></div><div class="field full"><label>Detalles adicionales</label><textarea placeholder="Describe motor, versión, fotografías u otros detalles."></textarea></div><div class="field"><label>Ciudad / zona</label><input placeholder="Ej. Tegucigalpa"></div><div class="field"><label>Entrega</label><select><option>Retiro o envío</option><option>Retiro en tienda</option><option>Envío a domicilio</option></select></div></div><div class="privacy">VIN completo y número de motor permanecen privados salvo autorización expresa.</div><div class="modal-actions"><button class="btn outline" onclick="closeQuote()">Cancelar</button><button class="btn red" onclick="submitQuote()">Enviar solicitud →</button></div></div>
@@ -1193,4 +1193,32 @@ header .brand:after{content:"PIETZI";font:italic 900 34px/1 Manrope,sans-serif;l
 .saved-item>button{border:0;background:#f6e9eb;color:#bd1023;width:30px;height:30px;border-radius:8px;font-size:20px}.saved-icon{width:38px;height:38px;border-radius:10px;background:#eaf0f7;color:#163d66;display:grid;place-items:center;font-size:20px}
 .saved-thumb{width:52px;height:48px;object-fit:cover;border-radius:8px}.privacy-note{font-size:10px;color:#8190a2;margin:12px 0 0}.bookmark.is-saved{color:#E50920!important}
 @media(max-width:650px){header{height:76px!important;min-height:76px!important}header .wrap.nav{height:76px!important;min-height:76px!important}.mobilebar{height:67px!important;padding-bottom:env(safe-area-inset-bottom)!important}.mobilebar a{font-size:9px!important}.mobilebar a i{font-size:21px!important}.utility-section{margin:26px 14px}.utility-heading h2{font-size:20px}.utility-heading p{font-size:12px}.utility-panel{padding:13px;border-radius:14px}.compare-inputs,.garage-form{grid-template-columns:1fr 1fr;gap:9px}.compare-inputs input,.garage-form input{height:41px;font-size:12px}}
+</style>
+
+<style id="pietzi-correction-user-final">
+/* Corrección explícita: acción principal grafito, cabecera navy y Mi Garaje al final */
+header,header .wrap.nav{background:#06172e!important}
+header{border:0!important;border-bottom:1px solid rgba(255,255,255,.12)!important;box-shadow:0 5px 18px rgba(2,13,29,.22)!important}
+header .brand img{display:block!important;visibility:visible!important;opacity:1!important;object-fit:contain!important;background:transparent!important}
+header .brand:before,header .brand:after{display:none!important;content:none!important}
+header .right .profile-edge{display:none!important}
+.quote-shortcut{
+ background:#171d26!important;background-image:none!important;color:#fff!important;
+ border:1px solid #303946!important;box-shadow:0 5px 14px rgba(15,23,34,.15)!important
+}
+.quote-shortcut:hover{background:#0d131c!important;background-image:none!important}
+.search-line button,.btn.red,.seller .btn{
+ background:#e50920!important;background-image:none!important;color:#fff!important;
+ border:1px solid #f04456!important;box-shadow:0 3px 10px rgba(229,9,32,.15)!important
+}
+.mobilebar{grid-template-columns:repeat(5,minmax(0,1fr))!important}
+.mobilebar a:last-child{color:#34465d!important}
+.mobilebar a:last-child i{color:#34465d!important}
+@media(max-width:650px){
+ header,header .wrap.nav{height:76px!important;min-height:76px!important}
+ .quote-shortcut{background:#171d26!important;background-image:none!important}
+ .mobilebar{grid-template-columns:repeat(5,minmax(0,1fr))!important}
+ .mobilebar a{font-size:9px!important}
+ .mobilebar a i{font-size:21px!important}
+}
 </style>
