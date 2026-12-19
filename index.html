@@ -785,7 +785,7 @@ header .right .dot{background:#E50920!important}
 </style>
 
 <body>
-<header><div class="wrap nav"><a class="brand" href="#inicio" aria-label="PIETZI"><img src="assets/pietzi-logo-transparent.webp" alt="PIETZI"></a><div class="right"><button aria-label="Notificaciones" onclick="toast('Notificaciones PIETZI')">♧<i class="dot"></i></button></div></div></header>
+<header><div class="wrap nav"><a class="brand" href="#inicio" aria-label="PIETZI"><img src="assets/pietzi-logo-transparent.webp" alt="PIETZI"></a><div class="right"><button class="notification-button" aria-label="Notificaciones" onclick="toast('Notificaciones PIETZI')"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9M10 21h4"/></svg><i class="dot"></i></button></div></div></header>
 
 <main><div class="social-shell" id="inicio">
 <section class="search-dock" id="buscador"><div class="search-caption">ENCUENTRA TU REPUESTO EN PIETZI</div><div class="search-line"><span class="search-glass">⌕</span><input id="search" placeholder="¿Qué repuesto buscas? Ej. alternador Honda CR-V"><button onclick="searchParts()">Buscar</button></div><button class="quote-shortcut" onclick="openQuote()">＋ Cotización en vivo <span>Recibe ofertas y elige tu tienda</span></button></section>
@@ -831,7 +831,7 @@ header .right .dot{background:#E50920!important}
 <a href="#" onclick="openQuote();return false"><i>＋</i>Cotizar</a>
 <a href="#comparar"><i>⇄</i>Comparar</a>
 <a href="#favoritos"><i>♡</i>Favoritos</a>
-<a href="#mi-garaje"><i>♙</i>Mi Garaje</a>
+<a href="#mi-garaje"><i class="garage-car-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 11 1.5-4.5A2 2 0 0 1 8.4 5h7.2a2 2 0 0 1 1.9 1.5L19 11M3 11h18v7H3zM5 18v2m14-2v2M6.5 14.5h.01M17.5 14.5h.01M3 13H1m22 0h-2"/></svg></i>Mi Garaje</a>
 </nav>
 <div class="backdrop" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
 <section class="modal pietzi-quote-modal">
@@ -843,7 +843,7 @@ header .right .dot{background:#E50920!important}
  <div class="modal-body quote-body">
   <div class="quote-progress"><span class="step on" id="st1"></span><span class="step" id="st2"></span><span class="step" id="st3"></span></div>
   <div id="accessGate" class="quote-gate" hidden>
-   <div class="gate-icon">♙</div><h3>Tu cuenta necesita estar verificada</h3>
+   <div class="gate-icon">🚗</div><h3>Tu cuenta necesita estar verificada</h3>
    <p>Las cotizaciones en vivo están disponibles para perfiles registrados y verificados. Iniciá sesión y completá la verificación para solicitar ofertas.</p>
    <a class="gate-primary" href="#registro" onclick="closeQuote()">Iniciar sesión / registrarme</a>
    <small>Tu Garaje y tu ciudad se cargarán automáticamente desde tu perfil.</small>
