@@ -537,6 +537,14 @@ main{padding:0 0 92px}
  .shop-strip{grid-template-columns:1fr;padding:0 12px}
  .mobilebar{height:66px}
 }
+
+/* Original PIETZI category imagery generated for this product */
+.category-photo{position:absolute;inset:0;display:block;background-image:url('assets/parts-categories.webp');background-size:200% 200%;background-repeat:no-repeat;transition:transform .25s}
+.category-card:hover .category-photo{transform:scale(1.04)}
+.category-photo.motor{background-position:0 0}
+.category-photo.brakes{background-position:100% 0}
+.category-photo.suspension{background-position:0 100%}
+.category-photo.electrical{background-position:100% 100%}
 </style>
 
 <body>
@@ -545,10 +553,10 @@ main{padding:0 0 92px}
 <section class="home-search" id="buscador"><span class="eyebrow">MARKETPLACE AUTOMOTRIZ</span><h1>¿Qué repuesto estás buscando?</h1><p>Encuentra piezas en las tiendas de PIETZI o compara ofertas para tu vehículo.</p><div class="search-row"><label class="search-field"><span>⌕</span><input id="search" placeholder="Ej. Alternador Honda CR-V 2018, pastillas de freno..."></label><button class="search-action" onclick="searchParts()">Buscar en PIETZI</button></div></section>
 <section class="live-quote"><div><span class="live-label">COTIZACIÓN EN VIVO · ESTILO INDRIVE</span><h2>Una solicitud. Varias tiendas compitiendo por tu compra.</h2><p>Recibe ofertas, compara precio, compatibilidad, garantía y entrega. Tú eliges qué vendedor aceptar.</p></div><button onclick="openQuote()">Cotizar mi repuesto →</button></section>
 <div class="home-section"><div class="home-section-head"><div><h2>Categorías de repuestos</h2><p>Explora por sistema y encuentra la pieza correcta.</p></div><a href="#repuestos">Ver todas →</a></div><div class="category-grid" id="repuestos">
-<a class="category-card" href="#catalogo"><img src="https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?auto=format&fit=crop&w=700&q=85" alt="Partes de motor"><b>Motor y filtros</b></a>
-<a class="category-card" href="#catalogo"><img src="https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?auto=format&fit=crop&w=700&q=85" alt="Sistema de frenos"><b>Frenos</b></a>
-<a class="category-card" href="#catalogo"><img src="https://images.unsplash.com/photo-1486006920555-c77dcf18193c?auto=format&fit=crop&w=700&q=85" alt="Suspensión automotriz"><b>Suspensión y dirección</b></a>
-<a class="category-card" href="#catalogo"><img src="https://images.unsplash.com/photo-1487754180451-c456f405d72b?auto=format&fit=crop&w=700&q=85" alt="Componentes eléctricos"><b>Eléctrico y sensores</b></a>
+<a class="category-card" href="#catalogo"><span class="category-photo motor" role="img" aria-label="Categoría motor"></span><b>Motor y filtros</b></a>
+<a class="category-card" href="#catalogo"><span class="category-photo brakes" role="img" aria-label="Categoría frenos"></span><b>Frenos</b></a>
+<a class="category-card" href="#catalogo"><span class="category-photo suspension" role="img" aria-label="Categoría suspensión"></span><b>Suspensión y dirección</b></a>
+<a class="category-card" href="#catalogo"><span class="category-photo electrical" role="img" aria-label="Categoría eléctrico"></span><b>Eléctrico y sensores</b></a>
 <a class="category-card" href="#catalogo"><img src="https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?auto=format&fit=crop&w=700&q=85" alt="Transmisión"><b>Transmisión</b></a>
 <a class="category-card" href="#catalogo"><img src="https://images.unsplash.com/photo-1486006920555-c77dcf18193c?auto=format&fit=crop&w=700&q=85" alt="Aire acondicionado"><b>Aire acondicionado</b></a>
 <a class="category-card" href="#catalogo"><img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=700&q=85" alt="Carrocería"><b>Carrocería e iluminación</b></a>
