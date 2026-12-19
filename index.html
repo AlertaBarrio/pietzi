@@ -22,9 +22,128 @@ main{padding:20px 0 55px}.layout{display:grid;grid-template-columns:210px minmax
 @media(max-width:1000px){.layout{grid-template-columns:185px minmax(0,1fr)}.aside{display:none}.links{gap:12px}}
 @media(max-width:650px){body{padding-bottom:65px}.top{display:none}.wrap{width:calc(100% - 26px)}header{height:57px}.nav{gap:9px}.brand{min-width:0;gap:5px}.symbol{width:27px;height:29px;font-size:19px}.word{font-size:20px}.links,.login{display:none}.search{height:33px;padding:0 8px}.search input{font-size:9px}.right{gap:5px}.right .btn{display:none}.intro{padding:16px 0}.intro-row{display:block}.intro p{font-size:9px}.intro-actions{margin-top:11px}.intro-actions .btn{flex:1}.intro-actions .btn{padding:10px 8px}.layout{display:block}.left{display:none}main{padding:13px 0 35px}.composer{padding:10px}.compose-actions button{font-size:8px}.story{flex-basis:68px}.ring{width:52px;height:52px}.feed{border-radius:9px}.feed-img{max-height:285px}.reels{gap:6px}.reel{height:180px}.reel-copy{left:7px;right:7px}.reel-copy b{font-size:9px}.parts{gap:7px}.part-img{height:105px}.quote-banner{display:block;padding:16px}.quote-banner h2{font-size:15px}.quote-banner .btn{width:100%;margin-top:11px}.footrow{display:block}.footlinks{margin-top:10px}.mobilebar{display:grid;position:fixed;z-index:60;bottom:0;left:0;right:0;height:63px;background:#fff;border-top:1px solid #e5e9ef;grid-template-columns:repeat(5,1fr);padding-bottom:env(safe-area-inset-bottom);box-shadow:0 -5px 25px #0613260c}.mobilebar a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;color:#7b8795;font-size:8px;font-weight:800}.mobilebar a.active{color:var(--red)}.mobilebar i{font-style:normal;font-size:18px}.grid{grid-template-columns:1fr}.field.full{grid-column:auto}.modal-head,.modal-body{padding:14px}.modal-actions .btn{min-width:0;flex:1}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{transition:none!important;scroll-behavior:auto!important}}
+
+/* PIETZI mobile social redesign: readable type, real brand asset */
+.brand{min-width:150px}.brand img{display:block;width:150px;height:50px;object-fit:contain;border-radius:5px;background:#05091f}
+body{font-size:16px;line-height:1.55}
+.top{font-size:11px}
+.links{font-size:13px}
+.search input{font-size:13px}
+.login{font-size:13px}
+.btn{font-size:14px;padding:13px 18px}
+.eyebrow{font-size:12px}
+h1{font-size:clamp(30px,4vw,44px)}
+.intro p{font-size:15px;line-height:1.55;max-width:760px}
+.layout{grid-template-columns:230px minmax(0,1fr) 275px;gap:20px}
+.profile b,.side a,.side-note{font-size:13px}
+.profile small{font-size:11px}
+.avatar{width:42px;height:42px;font-size:13px}
+.compose-input{font-size:15px;padding:13px 16px}
+.compose-actions button{font-size:12px;padding:6px}
+.story{flex-basis:88px}
+.ring{width:68px;height:68px}
+.story small{font-size:12px}
+.feed-head{padding:15px 16px}
+.feed-head .avatar{width:42px;height:42px}
+.feed-name{font-size:14px}
+.feed-name small{font-size:11px}
+.feed-text{font-size:15px;line-height:1.65;padding:0 16px 14px}
+.feed-img{max-height:440px}
+.actions{font-size:12px;padding:13px 16px;gap:20px}
+.section-head h2{font-size:22px}
+.section-head p{font-size:13px}
+.section-head a{font-size:12px}
+.reel{height:245px}
+.reel-copy small{font-size:10px}
+.reel-copy b{font-size:14px}
+.reel-copy span{font-size:11px}
+.quote-banner h2{font-size:22px}
+.quote-banner p{font-size:13px}
+.part-img{height:160px}
+.part-body{padding:13px}
+.part-body small{font-size:10px}
+.part-body b{font-size:14px}
+.part-body span{font-size:12px}
+.box-title{font-size:15px}
+.trend b,.seller p,.notice{font-size:12px}
+.trend small{font-size:11px}
+.seller h3{font-size:19px}
+.mobilebar a{font-size:11px}
+.mobilebar i{font-size:21px}
+@media(max-width:650px){
+ body{font-size:16px;padding-bottom:74px}
+ .wrap{width:calc(100% - 24px)}
+ header{height:66px}
+ .nav{gap:8px}
+ .brand{min-width:0;flex:0 0 112px}
+ .brand img{width:112px;height:42px}
+ .search{height:40px;min-width:0;flex:1;padding:0 9px}
+ .search input{font-size:12px;min-width:0}
+ .right{gap:2px}
+ .right>span{display:none}
+ .right button{font-size:19px}
+ .intro{padding:20px 0 18px}
+ .eyebrow{font-size:11px;letter-spacing:.13em}
+ h1{font-size:32px;line-height:1.08;margin:9px 0}
+ .intro p{font-size:14px;line-height:1.55}
+ .intro-actions{gap:8px;margin-top:15px}
+ .intro-actions .btn{font-size:13px;padding:13px 9px;min-height:48px}
+ main{padding:14px 0 36px}
+ .layout{display:block}
+ .left,.aside{display:none}
+ .composer{padding:13px;margin-bottom:14px}
+ .compose-row{gap:10px}
+ .compose-input{font-size:14px;padding:14px 15px}
+ .compose-actions{margin-top:12px;padding-top:10px}
+ .compose-actions button{font-size:11px}
+ .stories{gap:10px;padding:4px 0 15px}
+ .story{flex:0 0 76px}
+ .ring{width:62px;height:62px}
+ .story small{font-size:12px}
+ .feed{border-radius:12px;margin-bottom:18px}
+ .feed-head{padding:14px}
+ .feed-head .avatar{width:42px;height:42px}
+ .feed-name{font-size:14px}
+ .feed-name small{font-size:11px}
+ .feed-text{font-size:15px;line-height:1.65;padding:0 14px 14px}
+ .feed-img{max-height:none;height:auto;aspect-ratio:4/3;object-fit:cover}
+ .actions{font-size:12px;padding:13px 14px;gap:15px}
+ .section-head{margin:25px 0 13px}
+ .section-head h2{font-size:21px}
+ .section-head p{font-size:12px}
+ .section-head a{font-size:11px}
+ .reels{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+ .reel{height:220px}
+ .reel-copy{left:10px;right:10px;bottom:12px}
+ .reel-copy small{font-size:9px}
+ .reel-copy b{font-size:13px}
+ .reel-copy span{font-size:10px}
+ .quote-banner{padding:18px;margin:20px 0;border-radius:13px}
+ .quote-banner h2{font-size:20px}
+ .quote-banner p{font-size:13px;line-height:1.55}
+ .quote-banner .btn{font-size:14px;min-height:48px}
+ .parts{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+ .part{border-radius:11px}
+ .part-img{height:130px}
+ .part-body{padding:11px}
+ .part-body small{font-size:9px}
+ .part-body b{font-size:13px;line-height:1.3}
+ .part-body span{font-size:11px}
+ .mobilebar{height:72px}
+ .mobilebar a{font-size:10px;gap:4px}
+ .mobilebar i{font-size:21px}
+ .footbrand{font-size:24px}
+ .footer p,.footlinks{font-size:11px}
+}
+@media(max-width:380px){
+ .brand{flex-basis:96px}.brand img{width:96px}
+ .intro-actions .btn{font-size:12px}
+ .actions{gap:10px;font-size:11px}
+ .reel{height:195px}
+}
 </style></head><body>
 <div class="top"><div class="wrap"><span>PIETZI · EL MERCADO INTELIGENTE DE REPUESTOS</span><b>Un pedido. Múltiples ofertas. Tú decides.</b></div></div>
-<header><div class="wrap nav"><a class="brand" href="#"><span class="symbol">P</span><span class="word">Pietz<i>i</i></span></a><nav class="links"><a href="#inicio">Inicio</a><a href="#videos">Videos</a><a href="#repuestos">Repuestos</a><a href="#comunidad">Comunidad</a><a href="#garaje">Mi Garaje</a></nav><label class="search">⌕ <input id="search" placeholder="Busca piezas, marcas, tiendas..."></label><div class="right"><span style="font-size:9px;color:#657183">⌖ Honduras</span><button onclick="toast('Notificaciones: demostración.')">♧<i class="dot"></i></button><a class="login" href="#cuenta">Ingresar</a><button class="btn red" onclick="openQuote()">Solicitar repuesto</button></div></div></header>
+<header><div class="wrap nav"><a class="brand" href="#" aria-label="PIETZI inicio"><img src="assets/pietzi-logo.webp" alt="PIETZI" /></a><nav class="links"><a href="#inicio">Inicio</a><a href="#videos">Videos</a><a href="#repuestos">Repuestos</a><a href="#comunidad">Comunidad</a><a href="#garaje">Mi Garaje</a></nav><label class="search">⌕ <input id="search" placeholder="Busca piezas, marcas, tiendas..."></label><div class="right"><span style="font-size:9px;color:#657183">⌖ Honduras</span><button onclick="toast('Notificaciones: demostración.')">♧<i class="dot"></i></button><a class="login" href="#cuenta">Ingresar</a><button class="btn red" onclick="openQuote()">Solicitar repuesto</button></div></div></header>
 <section class="intro" id="inicio"><div class="wrap intro-row"><div><div class="eyebrow">Tu mundo automotriz, en un solo lugar</div><h1>Descubre. Aprende. Conecta.</h1><p>Una comunidad para quienes viven el mundo del automóvil. Y un mercado que trabaja para encontrar la pieza correcta.</p></div><div class="intro-actions"><button class="btn red" onclick="openQuote()">＋ Solicitar un repuesto</button><a class="btn outline" href="#repuestos">Explorar marketplace ↗</a></div></div></section>
 <main><div class="wrap layout">
 <aside class="left panel"><div class="profile"><div class="avatar">PT</div><div><b>Mi espacio PIETZI</b><small>Descubre tu mundo automotriz</small></div></div><nav class="side"><a class="active" href="#inicio">⌂　Inicio</a><a href="#videos">▷　Videos</a><a href="#repuestos">⚙　Repuestos</a><a href="#comunidad">◎　Comunidad</a><a href="#garaje">▣　Mi Garaje</a><a href="#expertos">✦　Expertos</a><a href="#magazine">▤　PIETZI Magazine</a></nav><div class="side-note"><b>Tu vehículo merece lo mejor.</b> Guarda tus vehículos para descubrir contenido y piezas relevantes para ellos.</div></aside>
