@@ -141,6 +141,129 @@ h1{font-size:clamp(30px,4vw,44px)}
  .actions{gap:10px;font-size:11px}
  .reel{height:195px}
 }
+
+/* PIETZI PRO SOCIAL EXPERIENCE — editorial community-first hierarchy */
+:root{--ink:#171b22;--navy:#111a27;--red:#e50920;--paper:#f2f4f6;--muted:#687383;--line:#e4e7eb;--charcoal:#242a33}
+.btn.red,.quote-banner .btn,.seller .btn{background:#252b34!important;color:#fff!important;box-shadow:0 5px 14px #10182020!important}
+.btn.red:hover,.quote-banner .btn:hover,.seller .btn:hover{background:#111820!important}
+header{background:#101722!important;border-bottom:1px solid #263242!important}
+header .links{color:#d7dee8!important}
+header .search{background:#202a38!important;border-color:#394555!important;color:#d6deea!important}
+header .search input{color:#fff!important}
+header .search input::placeholder{color:#b5bfcc!important}
+header .right>span,header .right button,header .login{color:#e0e5ec!important}
+.brand img{background:#05091f!important;border-radius:4px;width:164px;height:54px;object-fit:contain}
+body{background:#f1f3f5;color:#1a2029}
+.panel{border-radius:15px;box-shadow:0 2px 12px #17233508;border-color:#e7eaee}
+.intro{padding:20px 0}
+.intro p{font-size:15px}
+h1{font-size:clamp(32px,3.6vw,46px)}
+.layout{grid-template-columns:230px minmax(0,680px) 280px;justify-content:center;gap:22px}
+.feed{margin-bottom:18px}
+.feed-head{padding:17px 18px}
+.feed-head .avatar,.avatar{width:46px;height:46px;font-size:14px}
+.feed-name{font-size:15px}
+.feed-name small{font-size:12px}
+.feed-text{font-size:16px;line-height:1.7;padding:0 18px 16px}
+.feed-img{max-height:none;max-width:100%;object-fit:cover;aspect-ratio:16/10}
+.actions{font-size:13px;padding:14px 18px;gap:22px}
+.composer{padding:17px;margin-bottom:17px}
+.compose-input{font-size:16px;padding:15px 18px}
+.compose-actions button{font-size:13px}
+.story{flex-basis:94px}
+.ring{width:72px;height:72px}
+.story small{font-size:13px}
+.section-head h2{font-size:24px}
+.section-head p{font-size:14px}
+.reel{height:260px}
+.reel-copy b{font-size:15px}
+.reel-copy span{font-size:12px}
+.part-body b{font-size:15px}
+.part-body span{font-size:13px}
+.box-title{font-size:16px}
+.trend b,.seller p,.notice{font-size:13px}
+.mobilebar{background:#fff;border-top:1px solid #dfe3e8;box-shadow:0 -8px 28px #1018200c}
+.mobilebar a{font-size:11px;font-weight:800}
+.mobilebar i{font-size:22px}
+@media(max-width:1000px){.layout{grid-template-columns:200px minmax(0,680px);gap:16px}}
+@media(max-width:650px){
+ body{font-size:17px;line-height:1.58;padding-bottom:82px;background:#f1f3f5}
+ .wrap{width:100%}
+ header{height:64px}
+ .nav{padding:0 12px;gap:10px}
+ .brand{flex:0 0 118px;min-width:118px}
+ .brand img{width:118px;height:43px}
+ .search{height:40px;border-radius:9px;min-width:0}
+ .search input{font-size:12px}
+ .right{margin-left:0}
+ .right>span,.right .login{display:none}
+ .right button{font-size:21px}
+ /* A social network opens on its community feed, not a sales hero */
+ .intro{display:none}
+ main{padding:12px 0 28px}
+ .layout{display:block}
+ .left,.aside{display:none}
+ .center{width:100%;min-width:0}
+ .composer{margin:0 12px 14px;padding:14px;border-radius:14px}
+ .compose-row{gap:11px}
+ .compose-input{font-size:15px;padding:15px 16px;min-height:50px}
+ .compose-actions{gap:4px}
+ .compose-actions button{font-size:11px;padding:8px 2px;white-space:nowrap}
+ .stories{padding:3px 12px 17px;gap:11px}
+ .story{flex:0 0 76px}
+ .ring{width:64px;height:64px;padding:3px}
+ .story small{font-size:12px}
+ .feed{margin:0 0 16px;border-radius:0;border-left:0;border-right:0}
+ .feed-head{padding:15px 16px;gap:11px}
+ .feed-head .avatar,.avatar{width:44px;height:44px;font-size:14px}
+ .feed-name{font-size:15px}
+ .feed-name small{font-size:12px}
+ .feed-text{font-size:16px;line-height:1.65;padding:0 16px 15px}
+ .feed-img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;max-height:none}
+ .actions{padding:14px 16px;gap:0;justify-content:space-between;font-size:12px}
+ .section-head{margin:24px 15px 13px}
+ .section-head h2{font-size:22px}
+ .section-head p{font-size:13px}
+ .section-head a{font-size:12px}
+ .reels{padding:0 12px;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+ .reel{height:220px;border-radius:12px}
+ .reel-copy{left:11px;right:11px;bottom:12px}
+ .reel-copy small{font-size:10px}
+ .reel-copy b{font-size:14px;line-height:1.35}
+ .reel-copy span{font-size:11px}
+ .quote-banner{margin:22px 12px;padding:19px;border-radius:14px}
+ .quote-banner h2{font-size:21px}
+ .quote-banner p{font-size:14px;line-height:1.6}
+ .quote-banner .btn{width:100%;min-height:50px;font-size:14px;margin-top:14px}
+ .parts{padding:0 12px;gap:10px}
+ .part{border-radius:12px}
+ .part-img{height:132px}
+ .part-body{padding:12px}
+ .part-body small{font-size:10px}
+ .part-body b{font-size:14px;line-height:1.35}
+ .part-body span{font-size:12px}
+ .mobilebar{height:78px;padding:5px 3px env(safe-area-inset-bottom)}
+ .mobilebar a{font-size:11px;gap:5px}
+ .mobilebar i{font-size:23px}
+ .footer{padding:25px 14px}
+ .footer p,.footlinks{font-size:12px}
+ .backdrop{padding:8px}
+ .modal{border-radius:15px}
+ .modal-head h2{font-size:19px}
+ .field label{font-size:12px}
+ .field input,.field select,.field textarea{font-size:14px;padding:12px}
+ .privacy,.status small,.offer .meta,.notice{font-size:11px}
+ .offer-top b{font-size:13px}
+ .offer-top small{font-size:11px}
+ .price{font-size:17px}
+}
+@media(max-width:380px){
+ .brand{flex-basis:104px;min-width:104px}
+ .brand img{width:104px}
+ .search input{font-size:11px}
+ .compose-actions button{font-size:10px}
+}
+
 </style></head><body>
 <div class="top"><div class="wrap"><span>PIETZI · EL MERCADO INTELIGENTE DE REPUESTOS</span><b>Un pedido. Múltiples ofertas. Tú decides.</b></div></div>
 <header><div class="wrap nav"><a class="brand" href="#" aria-label="PIETZI inicio"><img src="assets/pietzi-logo.webp" alt="PIETZI" /></a><nav class="links"><a href="#inicio">Inicio</a><a href="#videos">Videos</a><a href="#repuestos">Repuestos</a><a href="#comunidad">Comunidad</a><a href="#garaje">Mi Garaje</a></nav><label class="search">⌕ <input id="search" placeholder="Busca piezas, marcas, tiendas..."></label><div class="right"><span style="font-size:9px;color:#657183">⌖ Honduras</span><button onclick="toast('Notificaciones: demostración.')">♧<i class="dot"></i></button><a class="login" href="#cuenta">Ingresar</a><button class="btn red" onclick="openQuote()">Solicitar repuesto</button></div></div></header>
@@ -149,7 +272,7 @@ h1{font-size:clamp(30px,4vw,44px)}
 <aside class="left panel"><div class="profile"><div class="avatar">PT</div><div><b>Mi espacio PIETZI</b><small>Descubre tu mundo automotriz</small></div></div><nav class="side"><a class="active" href="#inicio">⌂　Inicio</a><a href="#videos">▷　Videos</a><a href="#repuestos">⚙　Repuestos</a><a href="#comunidad">◎　Comunidad</a><a href="#garaje">▣　Mi Garaje</a><a href="#expertos">✦　Expertos</a><a href="#magazine">▤　PIETZI Magazine</a></nav><div class="side-note"><b>Tu vehículo merece lo mejor.</b> Guarda tus vehículos para descubrir contenido y piezas relevantes para ellos.</div></aside>
 <section class="center" id="comunidad">
 <div class="composer panel"><div class="compose-row"><div class="avatar">PT</div><button class="compose-input" onclick="toast('Publicar estará disponible al habilitar Comunidad.')">¿Qué está pasando con tu vehículo?</button></div><div class="compose-actions"><button onclick="toast('Publicación con foto: demostración.')">▧ Foto</button><button onclick="toast('Publicación de video: demostración.')">▷ Video</button><button onclick="openQuote()">⚙ Solicitar repuesto</button></div></div>
-<div class="stories"><div class="story"><div class="ring"><img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=160&q=80" alt=""></div><small>Expertos</small></div><div class="story"><div class="ring"><img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=160&q=80" alt=""></div><small>Talleres</small></div><div class="story"><div class="ring"><img src="https://images.unsplash.com/photo-1535713875002-d1d0cf37734e?auto=format&fit=crop&w=160&q=80" alt=""></div><small>Comunidad</small></div><div class="story"><div class="ring"><img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=160&q=80" alt=""></div><small>Tiendas</small></div><div class="story"><div class="ring"><img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=160&q=80" alt=""></div><small>Proyectos</small></div></div>
+<div class="stories"><div class="story"><div class="ring"><img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=160&q=80" alt=""></div><small>Expertos</small></div><div class="story"><div class="ring"><img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=160&q=80" alt=""></div><small>Talleres</small></div><div class="story"><div class="ring"><img src="https://images.unsplash.com/photo-1527980965255-d3b416303d12?auto=format&fit=crop&w=160&q=80" alt=""></div><small>Comunidad</small></div><div class="story"><div class="ring"><img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=160&q=80" alt=""></div><small>Tiendas</small></div><div class="story"><div class="ring"><img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=160&q=80" alt=""></div><small>Proyectos</small></div></div>
 <article class="feed panel"><div class="feed-head"><div class="avatar">ME</div><div class="feed-name">Mecánica y Experiencia <small>Contenido editorial · hace 2 h <span class="verified">✓ Experto</span></small></div><span class="more">•••</span></div><div class="feed-text"><b>Un ruido en la suspensión no debería ignorarse.</b> Aprende a reconocer algunas señales y cuándo conviene llevar el vehículo a revisión. La evaluación debe hacerla un profesional.</div><img class="feed-img" src="https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?auto=format&fit=crop&w=1200&q=85" alt="Mecánico revisando componentes de un vehículo"><div class="actions"><button onclick="like(this)">♡ Me gusta</button><button onclick="toast('Comentarios: demostración.')">◯ Comentar</button><button onclick="toast('Compartir: demostración.')">↗ Compartir</button><button class="save" onclick="toast('Guardado: demostración.')">♧ Guardar</button></div></article>
 <div class="section-head" id="videos"><div><h2>Videos que te enseñan</h2><p>Consejos, reparaciones y experiencias de la comunidad.</p></div><a href="#videos">Ver todos →</a></div>
 <div class="reels"><article class="reel"><img src="https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?auto=format&fit=crop&w=500&q=80" alt=""><button class="play" onclick="toast('Reproductor de video: demostración.')">▶</button><div class="reel-copy"><small>CONSEJO EXPERTO</small><b>¿Por qué revisar los frenos a tiempo?</b><span>Aprende en 40 segundos</span></div></article><article class="reel"><img src="https://images.unsplash.com/photo-1486006920555-c77dcf18193c?auto=format&fit=crop&w=500&q=80" alt=""><button class="play" onclick="toast('Reproductor de video: demostración.')">▶</button><div class="reel-copy"><small>BAJO EL CAPÓ</small><b>Conoce el sistema de enfriamiento</b><span>Guía de mantenimiento</span></div></article><article class="reel"><img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=500&q=80" alt=""><button class="play" onclick="toast('Reproductor de video: demostración.')">▶</button><div class="reel-copy"><small>COMUNIDAD</small><b>Proyectos que inspiran</b><span>Historias de propietarios</span></div></article></div>
