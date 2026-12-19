@@ -782,3 +782,62 @@ function rvLike(b){b.innerHTML=b.classList.toggle('active')?'♥<small>Te gusta<
 function setFilter(b){document.querySelectorAll('.reel-filters button').forEach(x=>x.classList.remove('on'));b.classList.add('on');toast('Filtro '+b.textContent)}
 const rvStage=document.getElementById('reelStage');rvStage.addEventListener('touchstart',e=>{rvStartY=e.touches[0].clientY},{passive:true});rvStage.addEventListener('touchend',e=>{const d=rvStartY-e.changedTouches[0].clientY;if(d>45)nextReel();else if(d< -45)rvIndex=(rvIndex+rvItems.length-1)%rvItems.length,showReel()},{passive:true});rvStage.addEventListener('click',e=>{if(e.target===rvStage||e.target.id==='rvImage'){rvPaused=!rvPaused;toast(rvPaused?'Pausado':'Reproduciendo vista previa')}});document.getElementById('search').addEventListener('keydown',e=>{if(e.key==='Enter')searchParts()});modal.addEventListener('click',e=>{if(e.target===modal)closeQuote()});document.addEventListener('keydown',e=>{if(e.key==='Escape')closeQuote()});
 </script></body></html>
+<style>
+
+/* PIETZI visual refresh: vivid premium palette + horizontal social Reels rail */
+:root{
+ --paper:#f7f9fc;--ink:#17243a;--navy:#102b4e;--line:#e5ebf2;
+ --charcoal:#252d38;--electric:#2868e8;--aqua:#12a6a0;--gold:#d9a441;
+ --muted:#738198;--red:#e50920;
+}
+body{background:var(--paper);color:var(--ink)}
+header{background:#fff!important;border-bottom:1px solid #e6ebf2!important}
+.search-dock,.panel,.social-post,.search-dock{box-shadow:0 7px 24px rgba(24,55,91,.055);border-color:#e6ebf2}
+.search-caption{color:#47617f}
+.search-line{background:#f1f5fb;border-color:#dce5f0}
+.search-line:focus-within{border-color:var(--electric);box-shadow:0 0 0 3px rgba(40,104,232,.10)}
+.search-line button,.quote-shortcut,.btn.red,.quote-banner .btn,.seller .btn{
+ background:var(--charcoal)!important;color:#fff!important;border:1px solid #394452!important;
+ box-shadow:0 5px 14px rgba(21,35,54,.13)!important
+}
+.search-line button:hover,.quote-shortcut:hover,.btn.red:hover,.quote-banner .btn:hover,.seller .btn:hover{
+ background:#111b29!important;transform:translateY(-1px)
+}
+.reel-filters button{background:#fff;border-color:#dce5ef;color:#50617a}
+.reel-filters button.on{background:var(--electric)!important;border-color:var(--electric)!important;color:#fff!important;box-shadow:0 5px 15px rgba(40,104,232,.2)}
+.story .ring,.ring{background:linear-gradient(135deg,var(--electric),var(--aqua),var(--gold))}
+.story small{color:#52647d}
+.section-head h2,.row-head h2{color:#152d4d}
+.market-feature,.quote-strip{background:linear-gradient(115deg,#12365f,#1c5685)!important}
+.market-feature .btn,.quote-strip button{background:#fff!important;color:#18395d!important}
+.category-rail .cat span{background:#eaf2ff!important;color:#2868e8!important;border-color:#d8e6fb}
+.category-rail .cat:nth-child(2n) span{background:#e7f8f5!important;color:#078f89!important;border-color:#ccefe9}
+.vertical-reel{flex:0 0 178px;width:178px;aspect-ratio:9/14;border-radius:15px;scroll-snap-align:start;box-shadow:0 8px 22px rgba(14,35,60,.13)}
+.reel-wall{
+ display:flex!important;flex-wrap:nowrap!important;gap:13px!important;
+ overflow-x:auto!important;overflow-y:hidden!important;
+ padding:2px 2px 13px!important;margin:0 -2px;
+ scroll-snap-type:x mandatory;scroll-padding:2px;
+ scrollbar-width:none;-webkit-overflow-scrolling:touch;
+}
+.reel-wall::-webkit-scrollbar{display:none}
+.vertical-reel:after{background:linear-gradient(180deg,rgba(7,18,34,.04),rgba(7,18,34,.02) 38%,rgba(7,18,34,.88))!important}
+.vertical-reel img{transition:transform .65s cubic-bezier(.2,.7,.2,1);animation:reelDrift 10s ease-in-out infinite alternate}
+.vertical-reel:hover img{transform:scale(1.09)}
+.reel-play{background:rgba(255,255,255,.28);backdrop-filter:blur(9px);border:1px solid rgba(255,255,255,.8);box-shadow:0 5px 18px rgba(0,0,0,.22)}
+.reel-badge{color:#173453;border-radius:7px;box-shadow:0 3px 10px rgba(0,0,0,.12)}
+.reel-info b{font-size:13px}
+.reel-info small{color:#e4edf8}
+.feed-tabs button.selected{background:var(--electric)!important;border-color:var(--electric)!important}
+.mobilebar a.active{color:var(--electric)!important}
+.mobilebar a.active i{filter:drop-shadow(0 3px 5px rgba(40,104,232,.22))}
+@media(max-width:650px){
+ .reel-wall{gap:11px!important;padding:2px 13px 14px!important;margin:0!important}
+ .vertical-reel{flex:0 0 166px;width:166px;aspect-ratio:9/14;border-radius:14px}
+ .reel-info b{font-size:12px}
+ .reel-info small{font-size:10px}
+ .section-head{margin-left:14px;margin-right:14px}
+ .reel-filters{padding-left:13px!important;padding-right:13px!important}
+}
+
+</style>
