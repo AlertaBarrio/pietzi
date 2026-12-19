@@ -319,27 +319,140 @@ header .right>span,header .right button,header .login{color:#334155!important}
  .shop-card b{font-size:13px}
  .shop-card small{font-size:11px}
 }
-</style></head><body>
-<div class="top"><div class="wrap"><span>PIETZI · EL MERCADO INTELIGENTE DE REPUESTOS</span><b>Un pedido. Múltiples ofertas. Tú decides.</b></div></div>
-<header><div class="wrap nav"><a class="brand" href="#" aria-label="PIETZI inicio"><img src="assets/pietzi-logo.webp" alt="PIETZI" /></a><nav class="links"><a href="#inicio">Inicio</a><a href="#videos">Videos</a><a href="#repuestos">Repuestos</a><a href="#comunidad">Comunidad</a><a href="#garaje">Mi Garaje</a></nav><label class="search">⌕ <input id="search" placeholder="Busca repuestos, marcas, OEM..."></label><div class="right"><span style="font-size:9px;color:#657183">⌖ Honduras</span><button onclick="toast('Notificaciones: demostración.')">♧<i class="dot"></i></button><a class="login" href="#cuenta">Ingresar</a><button class="btn red" onclick="openQuote()">Solicitar repuesto</button></div></div></header>
-<section class="intro" id="inicio"><div class="wrap intro-row"><div><div class="eyebrow">Tu mundo automotriz, en un solo lugar</div><h1>Descubre. Aprende. Conecta.</h1><p>Una comunidad para quienes viven el mundo del automóvil. Y un mercado que trabaja para encontrar la pieza correcta.</p></div><div class="intro-actions"><button class="btn red" onclick="openQuote()">＋ Solicitar un repuesto</button><a class="btn outline" href="#repuestos">Explorar marketplace ↗</a></div></div></section>
-<main><div class="wrap layout">
-<aside class="left panel"><div class="profile"><div class="avatar">PT</div><div><b>Mi espacio PIETZI</b><small>Descubre tu mundo automotriz</small></div></div><nav class="side"><a class="active" href="#inicio">⌂　Inicio</a><a href="#videos">▷　Videos</a><a href="#repuestos">⚙　Repuestos</a><a href="#comunidad">◎　Comunidad</a><a href="#garaje">▣　Mi Garaje</a><a href="#expertos">✦　Expertos</a><a href="#magazine">▤　PIETZI Magazine</a></nav><div class="side-note"><b>Tu vehículo merece lo mejor.</b> Guarda tus vehículos para descubrir contenido y piezas relevantes para ellos.</div></aside>
-<section class="center" id="comunidad">
-<div class="composer panel"><div class="compose-row"><div class="avatar">PT</div><button class="compose-input" onclick="toast('Publicar estará disponible al habilitar Comunidad.')">¿Qué está pasando con tu vehículo?</button></div><div class="compose-actions"><button onclick="toast('Publicación con foto: demostración.')">▧ Foto</button><button onclick="toast('Publicación de video: demostración.')">▷ Video</button><button onclick="openQuote()">⚙ Solicitar repuesto</button></div></div>
+</style>
+/* RADICAL RESET: white DriveX-inspired social marketplace */
+:root{--red:#e50920;--navy:#111e31;--ink:#182333;--muted:#758092;--line:#e7eaf0}
+body{background:#f4f5f7;color:var(--ink);font-family:'DM Sans',sans-serif}
+.top{display:none}
+header{height:66px;background:#fff;border-bottom:1px solid #e8ebef;position:sticky;top:0}
+.nav{gap:15px}
+.brand{min-width:150px}
+.brand img{display:block;width:142px;height:46px;object-fit:contain;object-position:left center;background:#080d25;border-radius:4px}
+.links{display:none}
+.search{height:43px;max-width:none;flex:1;background:#f4f6f8}
+.search input{font-size:14px}
+.right{gap:10px}
+.right>span,.login,.right .btn{display:none!important}
+.right button{font-size:23px}
+.intro{display:none}
+main{padding:0 0 80px}
+.layout{display:block;width:min(1180px,100%);padding:0 18px}
+.left,.aside{display:none}
+.center{width:100%;max-width:980px;margin:auto}
+.composer{display:none}
+.stories{padding:17px 0 16px;gap:15px;border-bottom:1px solid #e6e9ee;margin:0 -18px;padding-left:18px;padding-right:18px;background:#fff}
+.story{flex:0 0 76px}
+.ring{width:67px;height:67px;padding:3px}
+.story small{font-size:11px;color:#566171}
+.feed{border-radius:0;border-left:0;border-right:0;box-shadow:none;margin:0 -18px 14px}
+.feed-head{padding:15px 18px}
+.feed-head .avatar{width:42px;height:42px}
+.feed-name{font-size:14px}
+.feed-name small{font-size:11px}
+.feed-text{font-size:15px;line-height:1.55;padding:0 18px 13px}
+.feed-img{max-height:520px;object-fit:cover}
+.actions{font-size:12px;padding:13px 18px}
+.section-head{margin:24px 0 13px}
+.section-head h2{font-size:20px}
+.section-head p{font-size:12px}
+.section-head a{font-size:12px}
+.reels{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.reel{height:260px;border-radius:12px}
+.reel-copy{left:13px;right:13px;bottom:13px}
+.reel-copy small{font-size:9px}
+.reel-copy b{font-size:14px}
+.reel-copy span{font-size:10px}
+.play{width:38px;height:38px;font-size:15px}
+.parts{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.part{border-radius:12px}
+.part-img{height:165px}
+.part-body{padding:12px}
+.part-body small{font-size:9px}
+.part-body b{font-size:13px}
+.part-body span{font-size:11px}
+.quote-banner{border-radius:12px;padding:22px}
+.quote-banner h2{font-size:20px}
+.quote-banner p{font-size:12px}
+.quote-banner .btn{font-size:12px;padding:13px 17px}
+.mobilebar{display:flex;position:fixed;z-index:60;bottom:0;left:0;right:0;height:67px;background:#fff;border-top:1px solid #e5e8ed;justify-content:space-around;align-items:center;padding-bottom:env(safe-area-inset-bottom)}
+.mobilebar a{display:flex;flex-direction:column;align-items:center;gap:3px;color:#7d8794;font-size:10px;font-weight:800;min-width:54px}
+.mobilebar i{font-style:normal;font-size:22px;line-height:1}
+.mobilebar a.active{color:var(--red)}
+.footer{display:none}
+.marketplace-first{margin:0 -18px 18px;border:0;border-radius:0;padding:16px 18px;background:#fff;box-shadow:none}
+.market-top{align-items:flex-start}
+.market-top h2{font-size:22px}
+.market-top p{font-size:13px}
+.market-search-btn{display:none}
+.category-rail{gap:10px;padding:15px 0 4px}
+.cat{flex:0 0 74px}
+.cat span{width:57px;height:57px;border-radius:15px;font-size:24px}
+.cat b{font-size:11px}
+.market-feature{margin-top:15px;padding:18px;border-radius:13px}
+.market-feature h3{font-size:18px}
+.market-feature p{font-size:12px}
+.market-feature .btn{font-size:12px;padding:12px 15px}
+.shop-strip{grid-template-columns:1fr 1fr}
+.shop-card{padding:14px}
+.shop-card b{font-size:13px}
+.shop-card small{font-size:11px}
+.section-head#videos{margin-top:25px}
+@media(max-width:600px){
+ .nav{width:calc(100% - 24px);gap:10px}
+ .brand{min-width:0;flex:0 0 118px}
+ .brand img{width:118px;height:42px}
+ .search{height:42px;padding:0 10px}
+ .search input{font-size:12px}
+ .right{margin-left:0}
+ .right button{font-size:21px}
+ .layout{padding:0 0 10px}
+ .stories{margin:0;padding:14px 12px}
+ .story{flex-basis:72px}
+ .ring{width:65px;height:65px}
+ .marketplace-first{margin:0 0 14px;padding:17px 14px}
+ .market-top h2{font-size:20px;line-height:1.2}
+ .market-top p{font-size:12px;line-height:1.5}
+ .category-rail{margin:0 -14px;padding:14px 14px 3px;gap:8px}
+ .cat{flex-basis:70px}
+ .cat span{width:54px;height:54px}
+ .market-feature{display:block;padding:16px}
+ .market-feature h3{font-size:17px}
+ .market-feature p{font-size:12px;line-height:1.5}
+ .market-feature .btn{width:100%;margin-top:12px}
+ .section-head{padding:0 14px}
+ .reels{padding:0 12px;gap:9px}
+ .reel{height:225px}
+ .reel-copy b{font-size:12px}
+ .parts{grid-template-columns:repeat(2,minmax(0,1fr));padding:0 12px;gap:9px}
+ .part-img{height:135px}
+ .quote-banner{margin:18px 12px;padding:17px;display:block}
+ .quote-banner h2{font-size:18px}
+ .quote-banner p{font-size:11px;line-height:1.5}
+ .quote-banner .btn{width:100%;margin-top:12px}
+ .shop-strip{grid-template-columns:1fr;padding:0 12px}
+ .feed{margin:0 0 14px}
+ .feed-head{padding:13px 14px}
+ .feed-text{font-size:14px;padding:0 14px 12px}
+ .feed-img{max-height:390px}
+ .actions{padding:12px 14px;font-size:11px;gap:13px}
+ .mobilebar{height:66px}
+}
+</head>
+<body>
+<header><div class="wrap nav"><a class="brand" href="#inicio" aria-label="PIETZI"><img src="assets/pietzi-logo.webp" alt="PIETZI"></a><label class="search">⌕ <input id="search" placeholder="Busca repuestos, marcas, OEM..."></label><div class="right"><button aria-label="Notificaciones" onclick="toast('Notificaciones: demostración.')">♧<i class="dot"></i></button></div></div></header>
+<main><div class="wrap layout"><section class="center" id="inicio">
+<div class="section-head" style="margin-top:16px"><div><h2>Explora el mundo automotriz</h2><p>Encuentra piezas, descubre contenido y conecta con tu comunidad.</p></div></div>
 <div class="stories"><div class="story"><div class="ring"><img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=160&q=80" alt=""></div><small>Expertos</small></div><div class="story"><div class="ring"><img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=160&q=80" alt=""></div><small>Talleres</small></div><div class="story"><div class="ring"><img src="https://images.unsplash.com/photo-1527980965255-d3b416303d12?auto=format&fit=crop&w=160&q=80" alt=""></div><small>Comunidad</small></div><div class="story"><div class="ring"><img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=160&q=80" alt=""></div><small>Tiendas</small></div><div class="story"><div class="ring"><img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=160&q=80" alt=""></div><small>Proyectos</small></div></div>
-<article class="feed panel"><div class="feed-head"><div class="avatar">ME</div><div class="feed-name">Mecánica y Experiencia <small>Contenido editorial · hace 2 h <span class="verified">✓ Experto</span></small></div><span class="more">•••</span></div><div class="feed-text"><b>Un ruido en la suspensión no debería ignorarse.</b> Aprende a reconocer algunas señales y cuándo conviene llevar el vehículo a revisión. La evaluación debe hacerla un profesional.</div><img class="feed-img" src="https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?auto=format&fit=crop&w=1200&q=85" alt="Mecánico revisando componentes de un vehículo"><div class="actions"><button onclick="like(this)">♡ Me gusta</button><button onclick="toast('Comentarios: demostración.')">◯ Comentar</button><button onclick="toast('Compartir: demostración.')">↗ Compartir</button><button class="save" onclick="toast('Guardado: demostración.')">♧ Guardar</button></div></article>
-
-<div class="marketplace-first" id="repuestos">
- <div class="market-top"><div><span class="market-kicker">EL CORAZÓN DE PIETZI</span><h2>Encuentra el repuesto que necesitas</h2><p>Busca por pieza, vehículo o número de parte. Compara tiendas y ofertas.</p></div><button class="market-search-btn" onclick="document.getElementById('search').focus()">⌕ Buscar repuestos</button></div>
- <div class="category-rail" aria-label="Categorías de repuestos">
-  <a href="#repuestos" class="cat"><span>⚙</span><b>Motor</b></a><a href="#repuestos" class="cat"><span>◉</span><b>Frenos</b></a><a href="#repuestos" class="cat"><span>〰</span><b>Suspensión</b></a><a href="#repuestos" class="cat"><span>▤</span><b>Transmisión</b></a><a href="#repuestos" class="cat"><span>ϟ</span><b>Eléctrico</b></a><a href="#repuestos" class="cat"><span>❄</span><b>A/C</b></a><a href="#repuestos" class="cat"><span>◈</span><b>Carrocería</b></a><a href="#repuestos" class="cat"><span>◉</span><b>Llantas</b></a><a href="#repuestos" class="cat"><span>＋</span><b>Ver todas</b></a>
- </div>
- <div class="market-feature"><div><small>¿NO ENCUENTRAS LA PIEZA?</small><h3>Un pedido. Múltiples ofertas. Tú decides.</h3><p>Describe lo que buscas y las tiendas pertinentes podrán enviarte sus propuestas para que compares precio, compatibilidad, garantía y entrega.</p></div><button class="btn" onclick="openQuote()">Solicitar cotizaciones →</button></div>
-</div>
-<div class="section-head" id="repuestos"><div><h2>Repuestos destacados</h2><p>Explora categorías y encuentra lo que necesitas.</p></div><a href="#repuestos">Ir al marketplace →</a></div>
-<div class="parts"><article class="part panel"><div class="part-img"><img src="https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?auto=format&fit=crop&w=500&q=80" alt="Piezas de motor"></div><div class="part-body"><small>MOTOR</small><b>Componentes de motor</b><span>Explora por vehículo y referencia</span></div></article><article class="part panel"><div class="part-img"><img src="https://images.unsplash.com/photo-1600705722907-6e7a8f7f6e2c?auto=format&fit=crop&w=500&q=80" alt="Frenos"></div><div class="part-body"><small>FRENOS</small><b>Discos y pastillas</b><span>Compara marcas y condiciones</span></div></article><article class="part panel"><div class="part-img"><img src="https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?auto=format&fit=crop&w=500&q=80" alt="Suspensión"></div><div class="part-body"><small>SUSPENSIÓN</small><b>Amortiguadores y dirección</b><span>Consulta compatibilidad</span></div></article><article class="part panel"><div class="part-img"><img src="https://images.unsplash.com/photo-1486006920555-c77dcf18193c?auto=format&fit=crop&w=500&q=80" alt="Componentes automotrices"></div><div class="part-body"><small>LUBRICANTES</small><b>Aceites y filtros</b><span>Encuentra por especificación</span></div></article></div>
-<div class="section-head" id="videos"><div><h2>Videos que te enseñan</h2><p>Consejos, reparaciones y experiencias de la comunidad.</p></div><a href="#videos">Ver todos →</a></div>
+<div class="marketplace-first" id="repuestos"><div class="market-top"><div><span class="market-kicker">MARKETPLACE AUTOMOTRIZ</span><h2>Encuentra el repuesto exacto para tu vehículo</h2><p>Busca en tiendas, compara productos o solicita ofertas a varios vendedores.</p></div></div><div class="category-rail"><a href="#catalogo" class="cat"><span>⚙</span><b>Motor</b></a><a href="#catalogo" class="cat"><span>◉</span><b>Frenos</b></a><a href="#catalogo" class="cat"><span>〰</span><b>Suspensión</b></a><a href="#catalogo" class="cat"><span>▤</span><b>Transmisión</b></a><a href="#catalogo" class="cat"><span>ϟ</span><b>Eléctrico</b></a><a href="#catalogo" class="cat"><span>❄</span><b>A/C</b></a><a href="#catalogo" class="cat"><span>◈</span><b>Carrocería</b></a><a href="#catalogo" class="cat"><span>◉</span><b>Llantas</b></a><a href="#catalogo" class="cat"><span>＋</span><b>Más</b></a></div><div class="market-feature"><div><small>¿NO ENCUENTRAS LO QUE BUSCAS?</small><h3>Un pedido. Múltiples ofertas. Tú decides.</h3><p>Solicita una pieza y recibe propuestas de tiendas para comparar precio, compatibilidad, garantía y entrega.</p></div><button class="btn" onclick="openQuote()">Solicitar cotizaciones →</button></div></div>
+<div class="section-head" id="catalogo"><div><h2>Repuestos destacados</h2><p>Explora piezas y categorías populares.</p></div><a href="#catalogo">Ver marketplace →</a></div>
+<div class="parts"><article class="part panel"><div class="part-img"><img src="https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?auto=format&fit=crop&w=500&q=80" alt="Componentes de motor"></div><div class="part-body"><small>MOTOR</small><b>Componentes y filtros</b><span>Encuentra por vehículo y referencia</span></div></article><article class="part panel"><div class="part-img"><img src="https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?auto=format&fit=crop&w=500&q=80" alt="Frenos y suspensión"></div><div class="part-body"><small>FRENOS</small><b>Discos y pastillas</b><span>Compara marcas y condiciones</span></div></article><article class="part panel"><div class="part-img"><img src="https://images.unsplash.com/photo-1486006920555-c77dcf18193c?auto=format&fit=crop&w=500&q=80" alt="Componentes automotrices"></div><div class="part-body"><small>SUSPENSIÓN</small><b>Amortiguadores y dirección</b><span>Consulta compatibilidad</span></div></article></div>
+<div class="section-head" id="videos"><div><h2>Trending reels</h2><p>Videos cortos de autos, mecánica y proyectos.</p></div><a href="#videos">Ver todos →</a></div><div class="reels"><article class="reel"><img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=500&q=80" alt=""><button class="play" onclick="toast('Reproductor de video: demostración.')">▶</button><div class="reel-copy"><small>PROYECTOS</small><b>Máquinas que inspiran</b><span>Comunidad PIETZI</span></div></article><article class="reel"><img src="https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?auto=format&fit=crop&w=500&q=80" alt=""><button class="play" onclick="toast('Reproductor de video: demostración.')">▶</button><div class="reel-copy"><small>CONSEJO EXPERTO</small><b>Cuida tu sistema de frenos</b><span>Aprende con especialistas</span></div></article></div>
+<div class="section-head" id="comunidad"><div><h2>Feed de la comunidad</h2><p>Experiencias, consejos y publicaciones de tiendas y expertos.</p></div><a href="#comunidad">Ver comunidad →</a></div><article class="feed panel"><div class="feed-head"><div class="avatar">ME</div><div class="feed-name">Mecánica y Experiencia <small>Contenido editorial · <span class="verified">✓ Experto</span></small></div><span class="more">•••</span></div><div class="feed-text"><b>Un ruido en la suspensión no debería ignorarse.</b> Aprende a reconocer algunas señales y cuándo conviene llevar el vehículo a revisión.</div><img class="feed-img" src="https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?auto=format&fit=crop&w=1200&q=85" alt="Componentes mecánicos de un vehículo"><div class="actions"><button onclick="like(this)">♡ Me gusta</button><button onclick="toast('Comentarios: demostración.')">◯ Comentar</button><button onclick="toast('Compartir: demostración.')">↗ Compartir</button></div></article>
+<div class="section-head" id="tiendas"><div><h2>Tiendas en PIETZI</h2><p>Negocios con su propio perfil, catálogo e inventario.</p></div><a href="#tiendas">Explorar tiendas →</a></div><div class="shop-strip"><article class="shop-card"><div class="shop-mark">TR</div><div><b>Perfil de tienda profesional</b><small>Catálogo, precios, existencias, promociones y reputación.</small></div></article><article class="shop-card"><div class="shop-mark">PI</div><div><b>Vende en PIETZI</b><small>Publica inventario y responde solicitudes de compradores.</small></div></article></div>
+<div class="section-head" id="garaje"><div><h2>Mi Garaje</h2><p>Tus vehículos y sus repuestos compatibles.</p></div><a href="#garaje">Abrir garaje →</a></div><article class="feed panel"><div class="feed-head"><div class="avatar">🚘</div><div class="feed-name">Tu garaje comienza aquí <small>Registra marca, modelo, año, versión y motor.</small></div></div></article>
+</section></div></main>
+<nav class="mobilebar"><a class="active" href="#inicio"><i>⌂</i>Inicio</a><a href="#repuestos"><i>⚙</i>Repuestos</a><a href="#videos"><i>▷</i>Videos</a><a href="#comunidad"><i>◎</i>Comunidad</a><a href="#garaje"><i>▣</i>Mi Garaje</a></nav>
+d" id="videos"><div><h2>Videos que te enseñan</h2><p>Consejos, reparaciones y experiencias de la comunidad.</p></div><a href="#videos">Ver todos →</a></div>
 <div class="reels"><article class="reel"><img src="https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?auto=format&fit=crop&w=500&q=80" alt=""><button class="play" onclick="toast('Reproductor de video: demostración.')">▶</button><div class="reel-copy"><small>CONSEJO EXPERTO</small><b>¿Por qué revisar los frenos a tiempo?</b><span>Aprende en 40 segundos</span></div></article><article class="reel"><img src="https://images.unsplash.com/photo-1486006920555-c77dcf18193c?auto=format&fit=crop&w=500&q=80" alt=""><button class="play" onclick="toast('Reproductor de video: demostración.')">▶</button><div class="reel-copy"><small>BAJO EL CAPÓ</small><b>Conoce el sistema de enfriamiento</b><span>Guía de mantenimiento</span></div></article><article class="reel"><img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=500&q=80" alt=""><button class="play" onclick="toast('Reproductor de video: demostración.')">▶</button><div class="reel-copy"><small>COMUNIDAD</small><b>Proyectos que inspiran</b><span>Historias de propietarios</span></div></article></div>
 <div class="quote-banner"><div><h2>¿Qué repuesto estás buscando?</h2><p>Publica una solicitud. Los comercios pertinentes reciben una notificación y pueden enviarte sus ofertas. Tú comparas y eliges.</p></div><button class="btn" onclick="openQuote()">Solicitar cotización →</button></div>
 
