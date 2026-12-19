@@ -908,3 +908,55 @@ header .right button{color:#f5f8fc!important;background:rgba(255,255,255,.09)!im
 }
 
 </style>
+
+<style id="pietzi-header-reels-hotfix">
+
+/* PIETZI FINAL HEADER + HORIZONTAL REELS OVERRIDE */
+:root{--pietzi-navy:#0d1b32;--pietzi-blue:#6686ad;--pietzi-teal:#68aaa5;--pietzi-ink:#26364b}
+header{height:88px!important;min-height:88px!important;background:#0d1b32!important;border:0!important;box-shadow:0 4px 18px rgba(8,24,44,.16)!important}
+header .wrap.nav{height:88px!important;min-height:88px!important;padding:0 18px!important;display:flex!important;align-items:center!important}
+header .brand{
+ display:flex!important;align-items:center!important;justify-content:flex-start!important;
+ width:260px!important;min-width:0!important;height:84px!important;max-height:none!important;
+ overflow:visible!important;background:transparent!important;padding:0!important;margin:0!important
+}
+header .brand img{
+ display:block!important;visibility:visible!important;opacity:1!important;
+ width:250px!important;max-width:100%!important;height:auto!important;max-height:none!important;
+ aspect-ratio:3/1!important;object-fit:contain!important;object-position:center!important;
+ background:transparent!important;border:0!important;border-radius:0!important;padding:0!important;
+}
+header .right{margin-left:auto!important}
+header .right button{color:#f6f8fb!important;background:rgba(255,255,255,.09)!important;border:1px solid rgba(255,255,255,.15)!important}
+.search-line button,.quote-shortcut,.btn.red,.quote-banner .btn,.seller .btn{
+ background:#49627f!important;color:#fff!important;border:1px solid #5c7898!important;
+ box-shadow:0 4px 12px rgba(38,61,88,.12)!important
+}
+.search-line button:hover,.quote-shortcut:hover,.btn.red:hover,.quote-banner .btn:hover,.seller .btn:hover{background:#3d5673!important}
+.reel-filters button{background:#fff!important;color:#62748a!important;border:1px solid #dfe6ee!important}
+.reel-filters button.on{background:#6686ad!important;color:#fff!important;border-color:#6686ad!important}
+#reels.reel-wall{
+ display:flex!important;flex-flow:row nowrap!important;justify-content:flex-start!important;align-items:stretch!important;
+ width:100%!important;max-width:100%!important;box-sizing:border-box!important;
+ overflow-x:scroll!important;overflow-y:hidden!important;gap:14px!important;
+ padding:4px 18px 18px!important;margin:0!important;
+ scroll-snap-type:x mandatory!important;scroll-behavior:smooth!important;
+ -webkit-overflow-scrolling:touch!important;overscroll-behavior-x:contain!important;
+ scrollbar-width:none!important;touch-action:pan-x!important
+}
+#reels.reel-wall::-webkit-scrollbar{display:none!important}
+#reels.reel-wall>.vertical-reel{
+ display:block!important;float:none!important;flex:0 0 205px!important;
+ width:205px!important;min-width:205px!important;max-width:205px!important;
+ height:320px!important;min-height:320px!important;max-height:320px!important;
+ aspect-ratio:unset!important;scroll-snap-align:start!important;box-sizing:border-box!important
+}
+#reels.reel-wall>.vertical-reel img{position:absolute!important;inset:0!important;width:100%!important;height:100%!important;object-fit:cover!important}
+@media(max-width:650px){
+ header .brand{width:250px!important;height:84px!important}
+ header .brand img{width:240px!important}
+ #reels.reel-wall{padding-left:18px!important;padding-right:18px!important;gap:12px!important}
+ #reels.reel-wall>.vertical-reel{flex-basis:205px!important;width:205px!important;min-width:205px!important;max-width:205px!important;height:320px!important;min-height:320px!important}
+}
+
+</style>
