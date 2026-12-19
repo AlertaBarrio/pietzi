@@ -743,7 +743,7 @@ header .nav{overflow:visible!important}
 <main><div class="social-shell" id="inicio">
 <section class="search-dock" id="buscador"><div class="search-caption">ENCUENTRA TU REPUESTO EN PIETZI</div><div class="search-line"><span class="search-glass">⌕</span><input id="search" placeholder="¿Qué repuesto buscas? Ej. alternador Honda CR-V"><button onclick="searchParts()">Buscar</button></div><button class="quote-shortcut" onclick="openQuote()">＋ Cotización en vivo <span>Recibe ofertas y elige tu tienda</span></button></section>
 <section class="stories-block"><div class="row-head"><h2>Historias</h2><a href="#comunidad">Ver todas</a></div><div class="stories"><div class="story"><div class="ring add-story"><img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=160&q=85" alt=""><i>＋</i></div><small>Tu historia</small></div><div class="story"><div class="ring"><img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=160&q=85" alt=""></div><small>Expertos</small></div><div class="story"><div class="ring"><img src="https://images.unsplash.com/photo-1527980965255-d3b416303d12?auto=format&fit=crop&w=160&q=85" alt=""></div><small>Talleres</small></div><div class="story"><div class="ring"><img src="https://images.unsplash.com/photo-1506794778202-cad84cf45d1f?auto=format&fit=crop&w=160&q=85" alt=""></div><small>Tiendas</small></div><div class="story"><div class="ring"><img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=160&q=85" alt=""></div><small>Proyectos</small></div><div class="story"><div class="ring"><img src="https://images.unsplash.com/photo-1511919884226-fd3cad34687c?auto=format&fit=crop&w=160&q=85" alt=""></div><small>Ofertas</small></div></div></section>
-<section class="social-section"><div class="row-head"><h2>Reels en tendencia</h2><a href="#reels">Ver todos ↗</a></div><div class="reel-filters"><button class="on" onclick="setFilter(this)">Para ti</button><button onclick="setFilter(this)">Ofertas</button><button onclick="setFilter(this)">Tips</button><button onclick="setFilter(this)">Proyectos</button></div><div class="reel-wall" id="reels">
+<section class="social-section"><div class="row-head reel-heading"><div><h2>Reels para descubrir</h2><small>Ofertas · Mecánica · Proyectos · Comunidad</small></div><div class="reel-heading-actions"><button type="button" aria-label="Reels anteriores" onclick="scrollReels(-1)">‹</button><button type="button" aria-label="Más Reels" onclick="scrollReels(1)">›</button><a href="#reels">Ver todos ↗</a></div></div><div class="reel-filters"><button class="on" onclick="setFilter(this)">Para ti</button><button onclick="setFilter(this)">Ofertas</button><button onclick="setFilter(this)">Tips</button><button onclick="setFilter(this)">Proyectos</button></div><div class="reel-wall" id="reels">
 <button class="vertical-reel" type="button" onclick="openReel(0)"><img src="https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?auto=format&fit=crop&w=650&q=85" alt="Mecánica y repuestos"><span class="reel-badge">OFERTA DESTACADA</span><span class="reel-play">▶</span><span class="reel-info"><b>Encuentra la pieza correcta</b><small>Contenido de tienda · Vista previa</small></span></button>
 <button class="vertical-reel" type="button" onclick="openReel(1)"><img src="https://images.unsplash.com/photo-1486006920555-c77dcf18193c?auto=format&fit=crop&w=650&q=85" alt="Técnico revisando suspensión"><span class="reel-play">▶</span><span class="reel-info"><b>Un ruido que no debes ignorar</b><small>Tip de experto · Vista previa</small></span></button>
 <button class="vertical-reel" type="button" onclick="openReel(2)"><img src="https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?auto=format&fit=crop&w=650&q=85" alt="Reparación de motor"><span class="reel-badge">PIETZI SELECCIÓN</span><span class="reel-play">▶</span><span class="reel-info"><b>Así se trabaja un motor</b><small>Mecánica · Vista previa</small></span></button>
@@ -781,7 +781,84 @@ function toggleReelSound(){toast('El audio estará disponible cuando los Reels t
 function rvLike(b){b.innerHTML=b.classList.toggle('active')?'♥<small>Te gusta</small>':'♡<small>Me gusta</small>';b.style.color=b.classList.contains('active')?'#e9c58a':'#fff'}
 function setFilter(b){document.querySelectorAll('.reel-filters button').forEach(x=>x.classList.remove('on'));b.classList.add('on');toast('Filtro '+b.textContent)}
 const rvStage=document.getElementById('reelStage');rvStage.addEventListener('touchstart',e=>{rvStartY=e.touches[0].clientY},{passive:true});rvStage.addEventListener('touchend',e=>{const d=rvStartY-e.changedTouches[0].clientY;if(d>45)nextReel();else if(d< -45)rvIndex=(rvIndex+rvItems.length-1)%rvItems.length,showReel()},{passive:true});rvStage.addEventListener('click',e=>{if(e.target===rvStage||e.target.id==='rvImage'){rvPaused=!rvPaused;toast(rvPaused?'Pausado':'Reproduciendo vista previa')}});document.getElementById('search').addEventListener('keydown',e=>{if(e.key==='Enter')searchParts()});modal.addEventListener('click',e=>{if(e.target===modal)closeQuote()});document.addEventListener('keydown',e=>{if(e.key==='Escape')closeQuote()});
-</script></body></html>
+</script><style id="pietzi-social-identity-2026">
+/* PIETZI: own social identity, borrowing proven interaction patterns without cloning */
+:root{
+ --pietzi-night:#0b1d33;--pietzi-ink:#182b42;--pietzi-steel:#365a78;
+ --pietzi-blue:#4d83b8;--pietzi-teal:#3c9b91;--pietzi-coral:#d58b72;
+ --pietzi-paper:#f7f9fc;--pietzi-border:#e4eaf1;--pietzi-text:#26384d;
+}
+body{background:var(--pietzi-paper)!important;color:var(--pietzi-text)!important}
+.top{background:var(--pietzi-night)!important}
+header{background:var(--pietzi-night)!important;border-bottom:1px solid #ffffff18!important;box-shadow:0 4px 20px #0b1d3322!important}
+header .brand{width:250px!important;min-width:0!important;height:68px!important;overflow:visible!important}
+header .brand img{width:236px!important;height:62px!important;max-width:100%!important;object-fit:contain!important;object-position:left center!important;background:transparent!important;border:0!important;border-radius:0!important;padding:0!important;display:block!important}
+header .right button{background:#ffffff12!important;color:#f4f7fb!important;border:1px solid #ffffff20!important}
+.links a:hover{color:#8cc7c1!important}
+.search-dock{border:1px solid var(--pietzi-border)!important;box-shadow:0 8px 26px #1d3a5b0d!important}
+.search-caption{color:#58718c!important}
+.search-line{background:#f0f4f8!important;border-color:#dbe4ee!important}
+.search-line:focus-within{border-color:#6c98bd!important;box-shadow:0 0 0 3px #6c98bd20!important}
+.search-line button,.quote-shortcut,.btn.red,.quote-banner .btn,.seller .btn{
+ background:linear-gradient(135deg,#29445f,#365b78)!important;color:#fff!important;
+ border:1px solid #466985!important;border-radius:11px!important;
+ box-shadow:0 5px 14px #203d5a20!important;transition:all .2s ease!important
+}
+.search-line button:hover,.quote-shortcut:hover,.btn.red:hover,.quote-banner .btn:hover,.seller .btn:hover{
+ background:linear-gradient(135deg,#203b56,#2d4d6a)!important;transform:translateY(-1px)!important
+}
+.quote-shortcut span{color:#dce7f1!important}
+.ring{background:linear-gradient(135deg,#4e8db8 0%,#3b9e96 56%,#d2a36d 100%)!important}
+.add-story i{background:#29445f!important}
+.row-head h2{color:#18324e!important}
+.row-head a{color:#58718c!important}
+.reel-heading{align-items:center!important}
+.reel-heading>div:first-child small{display:block;color:#8190a2;font-size:11px;margin-top:3px}
+.reel-heading-actions{display:flex;align-items:center;gap:7px}
+.reel-heading-actions button{
+ width:31px;height:31px;border-radius:50%;border:1px solid #dce5ee;
+ background:#fff;color:#365b78;font-size:22px;line-height:1
+}
+.reel-heading-actions button:active{background:#e7eff7}
+.reel-heading-actions a{margin-left:4px}
+.reel-filters button{background:#fff!important;color:#60748a!important;border:1px solid #dce5ee!important}
+.reel-filters button.on{background:#365b78!important;color:#fff!important;border-color:#365b78!important;box-shadow:0 4px 12px #365b7826!important}
+#reels.reel-wall{
+ display:flex!important;flex-flow:row nowrap!important;align-items:stretch!important;
+ overflow-x:auto!important;overflow-y:hidden!important;
+ gap:13px!important;padding:4px 0 15px!important;margin:0!important;
+ scroll-snap-type:x mandatory!important;scroll-behavior:smooth!important;
+ -webkit-overflow-scrolling:touch!important;overscroll-behavior-x:contain!important;
+ scrollbar-width:none!important;touch-action:pan-x!important
+}
+#reels.reel-wall::-webkit-scrollbar{display:none!important}
+#reels.reel-wall>.vertical-reel{
+ display:block!important;flex:0 0 190px!important;width:190px!important;min-width:190px!important;
+ height:292px!important;min-height:292px!important;max-height:292px!important;
+ border-radius:17px!important;scroll-snap-align:start!important;
+ box-shadow:0 10px 24px #132b451e!important
+}
+#reels .vertical-reel img{transition:transform .7s cubic-bezier(.2,.75,.2,1)!important}
+#reels .vertical-reel:active img{transform:scale(1.06)!important}
+#reels .reel-play{background:#ffffff30!important;border:1px solid #ffffffa8!important;backdrop-filter:blur(8px)!important}
+#reels .reel-info{left:13px!important;right:12px!important;bottom:14px!important}
+#reels .reel-info b{font-size:14px!important;text-shadow:0 2px 8px #0008}
+#reels .reel-info small{font-size:10px!important}
+.category-scroller{scroll-snap-type:x mandatory!important;-webkit-overflow-scrolling:touch!important}
+.photo-category{flex-basis:132px!important;height:112px!important;border-radius:14px!important;scroll-snap-align:start!important}
+.mobilebar{border-top:1px solid #e4eaf1!important;box-shadow:0 -5px 20px #17314b0c!important}
+.mobilebar a.active{color:#365b78!important}
+.mobilebar a.active i{color:#365b78!important}
+@media(max-width:650px){
+ header .brand{width:240px!important;height:68px!important}
+ header .brand img{width:226px!important;height:60px!important}
+ .reel-heading-actions button{display:none}
+ .reel-heading-actions a{font-size:11px}
+ #reels.reel-wall{padding:4px 14px 15px!important;margin:0 -14px!important;gap:12px!important}
+ #reels.reel-wall>.vertical-reel{flex-basis:174px!important;width:174px!important;min-width:174px!important;height:275px!important;min-height:275px!important;max-height:275px!important}
+ .photo-category{flex-basis:124px!important;height:105px!important}
+}
+</style><script>function scrollReels(dir){const el=document.getElementById('reels');if(el)el.scrollBy({left:dir*205,behavior:'smooth'})}</script></body></html>
 <style>
 
 /* PIETZI visual refresh: vivid premium palette + horizontal social Reels rail */
