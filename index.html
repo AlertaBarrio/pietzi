@@ -570,22 +570,150 @@ header{background:#fff!important;border-bottom:1px solid #e6eaf0!important}
  .feed-tabs{padding:0 12px 12px}
  .category-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
+
+/* PIETZI social-first white redesign — final override */
+:root{--charcoal:#292f38;--charcoal2:#171d26;--soft:#f4f6f8;--stroke:#e6e9ed}
+html{scroll-behavior:smooth}
+body{background:#f5f6f8;color:#1d2632}
+header{height:76px!important;background:#fff!important;border-bottom:1px solid #e6e9ed!important}
+.nav{width:min(1240px,calc(100% - 28px));gap:18px}
+.brand{flex:0 0 188px!important;min-width:188px!important}
+.brand img{width:188px!important;height:auto!important;max-height:64px;object-fit:contain!important;object-position:left center!important;background:transparent!important;border-radius:0!important;display:block}
+.right button{color:#303945!important}
+main{padding:0 0 94px!important}
+.social-shell{width:min(1040px,100%);margin:0 auto;padding:0 20px 30px}
+.search-dock{background:#fff;padding:16px 18px 14px;margin:16px 0 10px;border:1px solid #e6e9ed;border-radius:16px;box-shadow:0 4px 18px #15243b08}
+.search-caption{font-size:10px;letter-spacing:.16em;font-weight:900;color:#667181;margin:0 0 9px}
+.search-line{height:54px;display:flex;align-items:center;gap:10px;border:1px solid #dce1e7;background:#f6f7f9;border-radius:12px;padding:0 8px 0 14px}
+.search-glass{font-size:25px;color:#677384;line-height:1}
+.search-line input{flex:1;min-width:0;border:0;outline:0;background:transparent;font:600 15px 'DM Sans';color:#1b2634}
+.search-line input::placeholder{color:#8993a0}
+.search-line button,.quote-shortcut{border:0;background:var(--charcoal)!important;color:#fff!important;border-radius:9px;font-weight:800}
+.search-line button{height:40px;padding:0 18px;font-size:13px}
+.quote-shortcut{margin-top:10px;width:100%;height:42px;text-align:left;padding:0 13px;font-size:12px}
+.quote-shortcut span{color:#c5cbd3;font-weight:500;margin-left:7px}
+.stories-block{padding:8px 0 13px}
+.row-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:12px 0 11px}
+.row-head h2{margin:0;font:800 19px Manrope;color:#202a38;letter-spacing:-.025em}
+.row-head a{font-size:12px;font-weight:800;color:#647083;white-space:nowrap}
+.stories{display:flex;gap:13px;overflow:auto;padding:2px 0 8px;scrollbar-width:none}
+.story{flex:0 0 76px;text-align:center}
+.ring{width:66px;height:66px;margin:0 auto 6px;padding:3px;border-radius:50%;background:linear-gradient(135deg,#d3a34d,#202b39,#c4a36d)}
+.ring img{width:100%;height:100%;border-radius:50%;object-fit:cover;border:2px solid #fff}
+.story small{font-size:11px;color:#626e7d;font-weight:700}
+.add-story{position:relative}
+.add-story i{position:absolute;right:-1px;bottom:-1px;width:22px;height:22px;border-radius:50%;background:#272e38;color:#fff;border:2px solid white;font-style:normal;font-size:16px;display:grid;place-items:center}
+.social-section{margin:18px 0 22px}
+.reel-filters,.feed-tabs{display:flex;gap:8px;overflow:auto;padding:0 0 12px;scrollbar-width:none}
+.reel-filters button,.feed-tabs button{flex:0 0 auto;border:1px solid #e1e5ea;background:#fff;color:#596575;padding:8px 15px;border-radius:22px;font-size:11px;font-weight:800}
+.reel-filters button.on,.feed-tabs button.selected{background:#252c35!important;color:white!important;border-color:#252c35!important}
+.reel-wall{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:11px}
+.vertical-reel{position:relative;display:block;aspect-ratio:9/14;border-radius:13px;overflow:hidden;background:#182333;color:#fff;isolation:isolate}
+.vertical-reel img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;animation:reelDrift 13s ease-in-out infinite alternate}
+.vertical-reel:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,#06101a22 0%,transparent 35%,#06101ad9 100%)}
+@keyframes reelDrift{from{transform:scale(1)}to{transform:scale(1.13) translate(-2%,1%)}}
+.reel-badge{position:absolute;top:10px;left:9px;background:#fff;color:#222a34;padding:6px 8px;border-radius:5px;font-size:8px;font-weight:900;letter-spacing:.05em}
+.reel-play{position:absolute;left:50%;top:47%;transform:translate(-50%,-50%);width:42px;height:42px;border:1px solid #ffffffa8;background:#ffffff38;backdrop-filter:blur(5px);border-radius:50%;display:grid;place-items:center;font-size:15px;padding-left:3px}
+.reel-info{position:absolute;left:11px;right:9px;bottom:12px}
+.reel-info b{display:block;font:800 13px/1.25 Manrope}
+.reel-info small{display:block;color:#dbe0e7;font-size:10px;margin-top:5px}
+.category-scroller{display:flex;gap:10px;overflow:auto;padding:1px 0 8px;scrollbar-width:none}
+.photo-category{position:relative;flex:0 0 118px;height:100px;border-radius:11px;overflow:hidden;background:#dce1e7;color:#fff}
+.photo-category img{width:100%;height:100%;object-fit:cover;transition:transform .3s}
+.photo-category:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#071321bb,transparent 70%)}
+.photo-category b{position:absolute;z-index:1;left:9px;bottom:9px;font:800 12px Manrope}
+.social-post{background:#fff;border:1px solid #e5e8ed;border-radius:15px;overflow:hidden;margin:0 0 14px;box-shadow:0 3px 14px #16223507}
+.post-top{display:flex;align-items:center;gap:10px;padding:14px 15px}
+.post-avatar{width:42px;height:42px;border-radius:50%;background:#202c3c;color:#fff;display:grid;place-items:center;font:800 13px Manrope}
+.store-avatar{background:#7b3438}
+.post-top b{display:block;font-size:13px;color:#202a36}
+.post-top small{display:block;font-size:10px;color:#84909d;margin-top:2px}
+.post-top small strong{color:#287b5b}
+.post-menu{margin-left:auto;border:0;background:none;color:#8b95a1;font-weight:900}
+.social-post p{margin:0;padding:0 15px 13px;font-size:14px;line-height:1.5;color:#4b5664}
+.social-post p b{color:#202a36}
+.post-photo{display:block;width:100%;max-height:480px;aspect-ratio:16/10;object-fit:cover}
+.post-actions{display:flex;align-items:center;justify-content:space-around;padding:12px 8px;border-top:1px solid #edf0f3}
+.post-actions button{border:0;background:none;color:#596575;font-size:11px;font-weight:800}
+.post-actions .bookmark{font-size:16px}
+.quote-strip{display:flex;align-items:center;justify-content:space-between;gap:15px;background:#172333;color:#fff;border-radius:15px;padding:19px;margin:22px 0}
+.quote-strip small{font-size:9px;letter-spacing:.15em;color:#c6a66b;font-weight:900}
+.quote-strip h2{font:800 18px Manrope;margin:5px 0}
+.quote-strip p{font-size:12px;color:#d2d9e2;margin:0}
+.quote-strip button{flex:0 0 auto;border:0;border-radius:9px;background:#303844;color:#fff;padding:13px 18px;font-weight:800}
+.store-cards{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.store-cards article{background:#fff;border:1px solid #e5e8ed;border-radius:13px;padding:14px;display:grid;grid-template-columns:42px 1fr;column-gap:10px;align-items:center}
+.store-logo{grid-row:span 2;width:42px;height:42px;border-radius:11px;background:#1d2a3c;color:white;display:grid;place-items:center;font:800 12px Manrope}
+.store-cards b{font-size:12px}.store-cards small{font-size:10px;color:#7e8997}
+.mobilebar{height:68px!important;background:#fff!important;border-top:1px solid #e3e7ec!important}
+.mobilebar a.active{color:#252c35!important}
+.mobilebar a{color:#77818e!important}
+.mobilebar i{font-size:22px!important}
+.search-action,.live-quote button,.btn.red,.quote-banner .btn,.seller .btn,.market-feature .btn{background:#292f38!important;color:#fff!important;box-shadow:none!important}
+@media(max-width:700px){
+ header{height:66px!important}
+ .nav{width:calc(100% - 20px);gap:8px}
+ .brand{flex:0 0 136px!important;min-width:136px!important}
+ .brand img{width:136px!important;height:auto!important;max-height:54px}
+ .right{margin-left:auto}
+ .social-shell{padding:0 12px 25px}
+ .search-dock{margin:12px 0 8px;padding:13px 12px 11px;border-radius:13px}
+ .search-caption{font-size:9px;margin-bottom:7px}
+ .search-line{height:49px;padding-left:11px;gap:6px}
+ .search-line input{font-size:13px}
+ .search-line button{height:37px;padding:0 13px;font-size:11px}
+ .quote-shortcut{height:39px;font-size:11px}
+ .stories-block{padding:6px 0 10px}
+ .row-head{margin:11px 0 9px}
+ .row-head h2{font-size:17px}
+ .row-head a{font-size:11px}
+ .stories{gap:10px}
+ .story{flex-basis:67px}
+ .ring{width:59px;height:59px}
+ .story small{font-size:10px}
+ .social-section{margin:15px 0 20px}
+ .reel-wall{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+ .vertical-reel{aspect-ratio:9/13}
+ .reel-info{left:9px;bottom:10px}
+ .reel-info b{font-size:12px}
+ .reel-info small{font-size:9px}
+ .reel-play{width:38px;height:38px}
+ .photo-category{flex-basis:104px;height:88px}
+ .social-post{border-radius:13px;margin-bottom:12px}
+ .post-top{padding:12px}
+ .post-avatar{width:38px;height:38px}
+ .social-post p{font-size:13px;padding:0 12px 11px}
+ .post-photo{aspect-ratio:4/3}
+ .post-actions{padding:11px 4px}
+ .post-actions button{font-size:10px}
+ .quote-strip{display:block;padding:16px;margin:17px 0}
+ .quote-strip h2{font-size:17px}
+ .quote-strip p{font-size:11px;line-height:1.45}
+ .quote-strip button{width:100%;margin-top:12px}
+ .store-cards{grid-template-columns:1fr}
+ .mobilebar{height:65px!important}
+}
 </style>
 
 <body>
 <header><div class="wrap nav"><a class="brand" href="#inicio" aria-label="PIETZI"><img src="assets/pietzi-logo.jpg" alt="PIETZI"></a><div class="right"><button aria-label="Notificaciones" onclick="toast('Notificaciones PIETZI')">♧<i class="dot"></i></button></div></div></header>
 
-<main><div class="wrap layout"><section class="center" id="inicio">
-<section class="home-search" id="buscador"><span class="eyebrow">PIETZI · TU MARKETPLACE AUTOMOTRIZ</span><h1>¿Qué repuesto buscas?</h1><p>Encuentra inventario de tiendas o compara ofertas para tu vehículo.</p><div class="search-row"><label class="search-field"><span>⌕</span><input id="search" placeholder="Ej. Alternador Honda CR-V 2018, pastillas de freno..."></label><button class="search-action" onclick="searchParts()">Buscar en PIETZI</button></div></section>
-<section class="live-quote"><div><span class="live-label">COTIZACIÓN EN VIVO · TÚ ELIGES</span><h2>Publica tu solicitud. Recibe ofertas de varias tiendas.</h2><p>Compara precios, compatibilidad, garantía y entrega. Acepta la oferta que más te convenga.</p></div><button onclick="openQuote()">Hacer cotización →</button></section>
-<div class="home-section"><div class="home-section-head"><div><h2>Historias PIETZI</h2><p>Expertos, talleres, tiendas, ofertas y proyectos.</p></div><a href="#comunidad">Ver comunidad →</a></div><div class="stories"><div class="story"><div class="ring"><img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=160&q=80" alt=""></div><small>Expertos</small></div><div class="story"><div class="ring"><img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=160&q=80" alt=""></div><small>Talleres</small></div><div class="story"><div class="ring"><img src="https://images.unsplash.com/photo-1527980965255-d3b416303d12?auto=format&fit=crop&w=160&q=80" alt=""></div><small>Comunidad</small></div><div class="story"><div class="ring"><img src="https://images.unsplash.com/photo-1506794778202-cad84cf45d1f?auto=format&fit=crop&w=160&q=80" alt=""></div><small>Tiendas</small></div><div class="story"><div class="ring"><img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=160&q=80" alt=""></div><small>Proyectos</small></div><div class="story"><div class="ring"><img src="https://images.unsplash.com/photo-1511919884226-fd3cad34687c?auto=format&fit=crop&w=160&q=80" alt=""></div><small>Ofertas</small></div></div></div>
-<div class="home-section"><div class="home-section-head"><div><h2>Reels destacados</h2><p>Ofertas de tiendas, consejos y contenido automotriz.</p></div><a href="#videos">Ver todos →</a></div><div class="reels" id="videos"><article class="reel"><img src="https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?auto=format&fit=crop&w=500&q=85" alt="Frenos"><span class="sponsor-tag">OFERTA DESTACADA</span><button class="play" onclick="toast('Reel de demostración')">▶</button><div class="reel-copy"><small>TIENDA · DESTACADO</small><b>Kit de frenos en promoción</b><span>Oferta de tienda afiliada</span></div></article><article class="reel"><img src="https://images.unsplash.com/photo-1486006920555-c77dcf18193c?auto=format&fit=crop&w=500&q=85" alt="Suspensión"><button class="play" onclick="toast('Reel de demostración')">▶</button><div class="reel-copy"><small>TIP EXPERTO</small><b>Señales de amortiguadores dañados</b><span>Aprende a identificarlas</span></div></article><article class="reel"><img src="https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?auto=format&fit=crop&w=500&q=85" alt="Motor"><button class="play" onclick="toast('Reel de demostración')">▶</button><div class="reel-copy"><small>MECÁNICA</small><b>El filtro correcto para tu motor</b><span>Consejo de mantenimiento</span></div></article><article class="reel"><img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=500&q=85" alt="Automóvil"><button class="play" onclick="toast('Reel de demostración')">▶</button><div class="reel-copy"><small>COMUNIDAD</small><b>Proyectos que inspiran</b><span>Historias PIETZI</span></div></article></div></div>
-<div class="home-section"><div class="home-section-head"><div><h2>Categorías de repuestos</h2><p>Fotografías reales de componentes. Explora por sistema.</p></div><a href="#catalogo">Ver todas →</a></div><div class="category-grid" id="repuestos">
-<a class="category-card" href="#catalogo"><span class="category-photo motor"></span><b>Motor y filtros</b></a><a class="category-card" href="#catalogo"><span class="category-photo brakes"></span><b>Frenos</b></a><a class="category-card" href="#catalogo"><span class="category-photo suspension"></span><b>Suspensión</b></a><a class="category-card" href="#catalogo"><span class="category-photo electrical"></span><b>Eléctrico</b></a>
-<a class="category-card" href="#catalogo"><img src="https://images.unsplash.com/photo-1487754180451-c456f405d72b?auto=format&fit=crop&w=700&q=85" alt="Transmisión"><b>Transmisión</b></a><a class="category-card" href="#catalogo"><img src="https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?auto=format&fit=crop&w=700&q=85" alt="Aire acondicionado"><b>Aire acondicionado</b></a><a class="category-card" href="#catalogo"><img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=700&q=85" alt="Carrocería"><b>Carrocería e iluminación</b></a><a class="category-card" href="#catalogo"><img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=700&q=85" alt="Llantas"><b>Llantas y accesorios</b></a></div></div>
-<div class="home-section" id="comunidad"><div class="home-section-head"><div><h2>Comunidad PIETZI</h2><p>Publicaciones, ofertas, videos y tiendas en un mismo feed.</p></div><a href="#comunidad">Ver comunidad →</a></div><div class="feed-tabs"><button class="selected" onclick="feedTab(this)">Publicaciones</button><button onclick="feedTab(this)">Ofertas</button><button onclick="feedTab(this)">Tips</button><button onclick="feedTab(this)">Tiendas</button></div><article class="feed panel"><div class="feed-head"><div class="avatar">TR</div><div class="feed-name">AutoRepuestos HN <small>Vendedor verificado · hace 2 h</small></div><span class="more">•••</span></div><div class="feed-text"><b>Oferta de la semana: kit de frenos delanteros.</b> Publicación de tienda con compatibilidad y disponibilidad por confirmar con el vendedor.</div><img class="feed-img" src="https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?auto=format&fit=crop&w=1200&q=85" alt="Kit de frenos"><div class="actions"><button onclick="like(this)">♡ Me gusta</button><button onclick="toast('Comentarios: demostración')">◯ Comentar</button><button onclick="toast('Compartir: demostración')">↗ Compartir</button></div></article><article class="feed panel"><div class="feed-head"><div class="avatar">ME</div><div class="feed-name">Mecánica y Experiencia <small>Contenido editorial · ✓ Experto</small></div><span class="more">•••</span></div><div class="feed-text"><b>¿Cómo identificar un amortiguador desgastado?</b> Aprende señales que conviene revisar antes de que afecten otros componentes.</div><img class="feed-img" src="https://images.unsplash.com/photo-1486006920555-c77dcf18193c?auto=format&fit=crop&w=1200&q=85" alt="Suspensión automotriz"><div class="actions"><button onclick="like(this)">♡ Me gusta</button><button onclick="toast('Comentarios: demostración')">◯ Comentar</button><button onclick="toast('Compartir: demostración')">↗ Compartir</button></div></article></div>
-<div class="home-section" id="tiendas"><div class="home-section-head"><div><h2>Tiendas PIETZI</h2><p>Perfiles comerciales para administrar inventario y recibir solicitudes.</p></div><a href="#tiendas">Explorar →</a></div><div class="shop-strip"><article class="shop-card"><div class="shop-mark">TR</div><div><b>Perfil de tienda profesional</b><small>Catálogo, precios, existencias, fotos y reputación.</small></div></article><article class="shop-card"><div class="shop-mark">PI</div><div><b>Vende en PIETZI</b><small>Publica inventario y responde cotizaciones de compradores.</small></div></article></div></div>
-</section></div></main>
+<main><div class="social-shell" id="inicio">
+<section class="search-dock" id="buscador"><div class="search-caption">ENCUENTRA TU REPUESTO EN PIETZI</div><div class="search-line"><span class="search-glass">⌕</span><input id="search" placeholder="¿Qué repuesto buscas? Ej. alternador Honda CR-V"><button onclick="searchParts()">Buscar</button></div><button class="quote-shortcut" onclick="openQuote()">＋ Cotización en vivo <span>Recibe ofertas y elige tu tienda</span></button></section>
+<section class="stories-block"><div class="row-head"><h2>Historias</h2><a href="#comunidad">Ver todas</a></div><div class="stories"><div class="story"><div class="ring add-story"><img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=160&q=85" alt=""><i>＋</i></div><small>Tu historia</small></div><div class="story"><div class="ring"><img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=160&q=85" alt=""></div><small>Expertos</small></div><div class="story"><div class="ring"><img src="https://images.unsplash.com/photo-1527980965255-d3b416303d12?auto=format&fit=crop&w=160&q=85" alt=""></div><small>Talleres</small></div><div class="story"><div class="ring"><img src="https://images.unsplash.com/photo-1506794778202-cad84cf45d1f?auto=format&fit=crop&w=160&q=85" alt=""></div><small>Tiendas</small></div><div class="story"><div class="ring"><img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=160&q=85" alt=""></div><small>Proyectos</small></div><div class="story"><div class="ring"><img src="https://images.unsplash.com/photo-1511919884226-fd3cad34687c?auto=format&fit=crop&w=160&q=85" alt=""></div><small>Ofertas</small></div></div></section>
+<section class="social-section"><div class="row-head"><h2>Reels en tendencia</h2><a href="#reels">Ver todos ↗</a></div><div class="reel-filters"><button class="on" onclick="setFilter(this)">Para ti</button><button onclick="setFilter(this)">Ofertas</button><button onclick="setFilter(this)">Tips</button><button onclick="setFilter(this)">Proyectos</button></div><div class="reel-wall" id="reels">
+<a class="vertical-reel" href="https://www.pexels.com/video/man-fixing-an-engine-8987406/" target="_blank" rel="noopener"><img src="https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?auto=format&fit=crop&w=650&q=85" alt="Mecánica y repuestos"><span class="reel-badge">OFERTA DESTACADA</span><span class="reel-play">▶</span><span class="reel-info"><b>Encuentra la pieza correcta</b><small>Contenido de tienda · Ver video ↗</small></span></a>
+<a class="vertical-reel" href="https://www.pexels.com/video/an-auto-mechanic-fixing-an-engine-8986883/" target="_blank" rel="noopener"><img src="https://images.unsplash.com/photo-1486006920555-c77dcf18193c?auto=format&fit=crop&w=650&q=85" alt="Técnico revisando suspensión"><span class="reel-play">▶</span><span class="reel-info"><b>Un ruido que no debes ignorar</b><small>Tip de experto · Ver video ↗</small></span></a>
+<a class="vertical-reel" href="https://www.pexels.com/video/a-man-working-on-a-car-engine-in-a-garage-18102448/" target="_blank" rel="noopener"><img src="https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?auto=format&fit=crop&w=650&q=85" alt="Reparación de motor"><span class="reel-badge">PIETZI SELECCIÓN</span><span class="reel-play">▶</span><span class="reel-info"><b>Así se trabaja un motor</b><small>Mecánica · Ver video ↗</small></span></a>
+<a class="vertical-reel" href="https://www.pexels.com/video/black-and-white-video-of-mechanic-checking-a-car-8987296/" target="_blank" rel="noopener"><img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=650&q=85" alt="Automóvil deportivo"><span class="reel-play">▶</span><span class="reel-info"><b>Pasión por los autos</b><small>Comunidad · Ver video ↗</small></span></a></div></section>
+<section class="social-section" id="repuestos"><div class="row-head"><h2>Explora repuestos</h2><a href="#categorias">Todas las categorías ↗</a></div><div class="category-scroller" id="categorias">
+<a class="photo-category" href="#catalogo"><img src="https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?auto=format&fit=crop&w=400&q=85" alt=""><b>Motor</b></a><a class="photo-category" href="#catalogo"><img src="https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?auto=format&fit=crop&w=400&q=85" alt=""><b>Frenos</b></a><a class="photo-category" href="#catalogo"><img src="https://images.unsplash.com/photo-1486006920555-c77dcf18193c?auto=format&fit=crop&w=400&q=85" alt=""><b>Suspensión</b></a><a class="photo-category" href="#catalogo"><img src="https://images.unsplash.com/photo-1487754180451-c456f405d72b?auto=format&fit=crop&w=400&q=85" alt=""><b>Transmisión</b></a><a class="photo-category" href="#catalogo"><img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=400&q=85" alt=""><b>Carrocería</b></a><a class="photo-category" href="#catalogo"><img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=400&q=85" alt=""><b>Accesorios</b></a></div></section>
+<section class="social-section" id="comunidad"><div class="row-head"><h2>Comunidad PIETZI</h2><a href="#comunidad">Explorar ↗</a></div><div class="feed-tabs"><button class="selected" onclick="feedTab(this)">Para ti</button><button onclick="feedTab(this)">Más recientes</button><button onclick="feedTab(this)">Expertos</button><button onclick="feedTab(this)">Tiendas</button></div>
+<article class="social-post"><div class="post-top"><div class="post-avatar">PT</div><div><b>PIETZI Garage</b><small>Contenido destacado · hace 20 min · <strong>✓ Verificado</strong></small></div><button class="post-menu">•••</button></div><p><b>¿Sabías que una correa desgastada puede afectar varios componentes?</b> Comparte tus dudas y experiencias con la comunidad.</p><img class="post-photo" src="https://images.unsplash.com/photo-1487754180451-c456f405d72b?auto=format&fit=crop&w=1200&q=90" alt="Trabajo mecánico en un taller"><div class="post-actions"><button onclick="like(this)">♡ Me gusta</button><button onclick="toast('Comentarios de demostración')">◯ Comentar</button><button onclick="toast('Compartir publicación')">↗ Compartir</button><button class="bookmark" onclick="toast('Guardado')">♧</button></div></article>
+<article class="social-post"><div class="post-top"><div class="post-avatar store-avatar">TR</div><div><b>Repuestos y Más</b><small>Perfil comercial · Publicación de ejemplo</small></div><button class="post-menu">•••</button></div><p><b>Producto destacado de la semana.</b> Consulta disponibilidad y compatibilidad con tu vehículo.</p><img class="post-photo" src="https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?auto=format&fit=crop&w=1200&q=90" alt="Componentes de frenos"><div class="post-actions"><button onclick="like(this)">♡ Me gusta</button><button onclick="toast('Comentarios de demostración')">◯ Comentar</button><button onclick="toast('Compartir publicación')">↗ Compartir</button><button class="bookmark" onclick="toast('Guardado')">♧</button></div></article></section>
+<section class="quote-strip"><div><small>COMPRA INTELIGENTE</small><h2>Un pedido. Varias ofertas. Vos elegís.</h2><p>Las tiendas reciben tu solicitud y compiten por ofrecerte la mejor opción.</p></div><button onclick="openQuote()">Cotizar ahora</button></section>
+<section class="social-section" id="tiendas"><div class="row-head"><h2>Tiendas destacadas</h2><a href="#tiendas">Ver tiendas ↗</a></div><div class="store-cards"><article><div class="store-logo">TR</div><b>Tu tienda puede estar aquí</b><small>Catálogo, inventario y ofertas para compradores.</small></article><article><div class="store-logo">PI</div><b>Crece con PIETZI</b><small>Perfil comercial y herramientas para vender.</small></article></div></section>
+</div></main>
 <nav class="mobilebar"><a class="active" href="#inicio"><i>⌂</i>Inicio</a><a href="#repuestos"><i>⌕</i>Repuestos</a><a href="#" onclick="openQuote();return false"><i>＋</i>Cotizar</a><a href="#videos"><i>▷</i>Reels</a><a href="#comunidad"><i>◎</i>Comunidad</a><a href="#tiendas"><i>▣</i>Tiendas</a></nav>
 <div class="backdrop" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><section class="modal"><div class="modal-head"><h2 id="modalTitle">Solicita tu repuesto</h2><button class="close" onclick="closeQuote()">×</button></div><div class="modal-body"><div class="steps"><span class="step on" id="st1"></span><span class="step" id="st2"></span><span class="step" id="st3"></span></div>
 <div id="formView"><p style="font-size:10px;color:#748092;margin:0 0 13px">PIETZI distribuirá tu solicitud a vendedores pertinentes para que puedan responderte con sus ofertas.</p><div class="grid"><div class="field"><label>Vehículo</label><input id="vehicle" placeholder="Ej. Honda CR-V 2018"></div><div class="field"><label>Repuesto *</label><input id="partName" placeholder="Ej. Alternador"></div><div class="field"><label>Número OEM (opcional)</label><input placeholder="Referencia de la pieza"></div><div class="field"><label>Condición aceptada</label><select><option>Nueva o usada</option><option>Solo nueva</option><option>Usada en buen estado</option><option>Reconstruida</option></select></div><div class="field full"><label>Detalles adicionales</label><textarea placeholder="Describe motor, versión, fotografías u otros detalles."></textarea></div><div class="field"><label>Ciudad / zona</label><input placeholder="Ej. Tegucigalpa"></div><div class="field"><label>Entrega</label><select><option>Retiro o envío</option><option>Retiro en tienda</option><option>Envío a domicilio</option></select></div></div><div class="privacy">VIN completo y número de motor permanecen privados salvo autorización expresa.</div><div class="modal-actions"><button class="btn outline" onclick="closeQuote()">Cancelar</button><button class="btn red" onclick="submitQuote()">Enviar solicitud →</button></div></div>
@@ -596,5 +724,5 @@ header{background:#fff!important;border-bottom:1px solid #e6eaf0!important}
 <div class="view" id="doneView"><div class="success"><div style="font-size:38px;color:#168253">✓</div><h3 style="font:900 19px Manrope;color:#10294d">¡Oferta seleccionada!</h3><p id="chosen" style="font-size:10px;color:#748092"></p><p style="font-size:9px;color:#8994a2">En la plataforma real, esta acción inicia el proceso de contacto y confirmación con el vendedor.</p><button class="btn red" onclick="closeQuote()">Entendido</button></div></div></div></section></div>
 <div class="toast" id="toast"></div>
 <script>
-const modal=document.getElementById('modal');function openQuote(){modal.classList.add('open');document.body.style.overflow='hidden';document.getElementById('formView').style.display='block';document.getElementById('offersView').classList.remove('active');document.getElementById('doneView').classList.remove('active');steps(1)}function closeQuote(){modal.classList.remove('open');document.body.style.overflow=''}function steps(n){[1,2,3].forEach(i=>document.getElementById('st'+i).classList.toggle('on',i<=n))}function submitQuote(){const p=document.getElementById('partName').value.trim();if(!p){document.getElementById('partName').focus();toast('Escribe el repuesto que necesitas.');return}document.getElementById('summary').textContent=p+(document.getElementById('vehicle').value?' · '+document.getElementById('vehicle').value:'');document.getElementById('formView').style.display='none';document.getElementById('offersView').classList.add('active');steps(2)}function choose(s){document.getElementById('offersView').classList.remove('active');document.getElementById('doneView').classList.add('active');document.getElementById('chosen').textContent='Seleccionaste la oferta de '+s+'. Esta selección es ilustrativa, no una compra real.';steps(3)}function toast(m){const e=document.getElementById('toast');e.textContent=m;e.classList.add('show');clearTimeout(window.tt);window.tt=setTimeout(()=>e.classList.remove('show'),2600)}function like(b){b.classList.toggle('liked');b.textContent=b.classList.contains('liked')?'♥ Te gusta':'♡ Me gusta'}function searchParts(){const q=document.getElementById('search').value.trim();if(!q){toast('Escribe qué repuesto estás buscando.');document.getElementById('search').focus();return}toast('Búsqueda de demostración: '+q);document.getElementById('repuestos').scrollIntoView({behavior:'smooth'})}function feedTab(b){document.querySelectorAll('.feed-tabs button').forEach(x=>x.classList.remove('selected'));b.classList.add('selected');toast('Filtro '+b.textContent+' (demostración)')}document.getElementById('search').addEventListener('keydown',e=>{if(e.key==='Enter')searchParts()});modal.addEventListener('click',e=>{if(e.target===modal)closeQuote()});document.addEventListener('keydown',e=>{if(e.key==='Escape')closeQuote()});
+const modal=document.getElementById('modal');function openQuote(){modal.classList.add('open');document.body.style.overflow='hidden';document.getElementById('formView').style.display='block';document.getElementById('offersView').classList.remove('active');document.getElementById('doneView').classList.remove('active');steps(1)}function closeQuote(){modal.classList.remove('open');document.body.style.overflow=''}function steps(n){[1,2,3].forEach(i=>document.getElementById('st'+i).classList.toggle('on',i<=n))}function submitQuote(){const p=document.getElementById('partName').value.trim();if(!p){document.getElementById('partName').focus();toast('Escribe el repuesto que necesitas.');return}document.getElementById('summary').textContent=p+(document.getElementById('vehicle').value?' · '+document.getElementById('vehicle').value:'');document.getElementById('formView').style.display='none';document.getElementById('offersView').classList.add('active');steps(2)}function choose(s){document.getElementById('offersView').classList.remove('active');document.getElementById('doneView').classList.add('active');document.getElementById('chosen').textContent='Seleccionaste la oferta de '+s+'. Esta selección es ilustrativa, no una compra real.';steps(3)}function toast(m){const e=document.getElementById('toast');e.textContent=m;e.classList.add('show');clearTimeout(window.tt);window.tt=setTimeout(()=>e.classList.remove('show'),2600)}function like(b){b.classList.toggle('liked');b.textContent=b.classList.contains('liked')?'♥ Te gusta':'♡ Me gusta'}function searchParts(){const q=document.getElementById('search').value.trim();if(!q){toast('Escribe qué repuesto estás buscando.');document.getElementById('search').focus();return}toast('Búsqueda de demostración: '+q);document.getElementById('repuestos').scrollIntoView({behavior:'smooth'})}function feedTab(b){document.querySelectorAll('.feed-tabs button').forEach(x=>x.classList.remove('selected'));b.classList.add('selected');toast('Filtro '+b.textContent+' (demostración)')}function setFilter(b){document.querySelectorAll('.reel-filters button').forEach(x=>x.classList.remove('on'));b.classList.add('on');toast('Reels: '+b.textContent)}document.getElementById('search').addEventListener('keydown',e=>{if(e.key==='Enter')searchParts()});modal.addEventListener('click',e=>{if(e.target===modal)closeQuote()});document.addEventListener('keydown',e=>{if(e.key==='Escape')closeQuote()});
 </script></body></html>
