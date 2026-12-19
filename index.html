@@ -784,7 +784,17 @@ header .right .dot{background:#E50920!important}
 }
 </style>
 
-<body>
+<style id="pietzi-featured-cards-compact-v3">
+#reels.reel-wall{display:flex!important;flex-flow:row nowrap!important;grid-template-columns:none!important;gap:9px!important;overflow-x:auto!important;overflow-y:hidden!important;scroll-snap-type:x mandatory!important;-webkit-overflow-scrolling:touch!important;scrollbar-width:none!important}
+#reels.reel-wall>.vertical-reel{flex:0 0 112px!important;width:112px!important;min-width:112px!important;max-width:112px!important;height:138px!important;min-height:138px!important;max-height:138px!important;aspect-ratio:auto!important;scroll-snap-align:start!important;border-radius:12px!important;overflow:hidden!important}
+#reels.reel-wall>.vertical-reel img{width:100%!important;height:100%!important;object-fit:cover!important}
+#reels.reel-wall>.vertical-reel .reel-play{width:28px!important;height:28px!important;font-size:10px!important}
+#reels.reel-wall>.vertical-reel .reel-info{left:7px!important;right:7px!important;bottom:7px!important}
+#reels.reel-wall>.vertical-reel .reel-info b{font-size:9px!important;line-height:1.15!important}
+#reels.reel-wall>.vertical-reel .reel-info small{font-size:7px!important;margin-top:2px!important}
+#reels.reel-wall>.vertical-reel .reel-badge{top:6px!important;left:6px!important;padding:3px 5px!important;font-size:6px!important}
+@media(max-width:650px){#reels.reel-wall{gap:8px!important;padding-left:12px!important;padding-right:12px!important}#reels.reel-wall>.vertical-reel{flex-basis:112px!important;width:112px!important;min-width:112px!important;max-width:112px!important;height:138px!important;min-height:138px!important;max-height:138px!important}}
+</style><body>
 <header><div class="wrap nav"><a class="brand" href="#inicio" aria-label="PIETZI"><img src="assets/pietzi-logo.jpg" alt="PIETZI"></a><div class="right"><button class="notification-button" aria-label="Notificaciones" onclick="toast('Notificaciones PIETZI')"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9M10 21h4"/></svg><i class="dot"></i></button></div></div></header>
 
 <main><div class="social-shell" id="inicio">
