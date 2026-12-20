@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#071a35">
+<title>Mi perfil | PIETZI</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#071a35;--navy2:#102d53;--red:#e21b35;--ink:#182435;--muted:#788596;--line:#e7ebf0;--bg:#f4f6f9;--white:#fff;--green:#14845a}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.5 "DM Sans",sans-serif}a{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer}
+.topbar{height:66px;background:var(--navy);color:white;display:flex;align-items:center;justify-content:space-between;padding:0 max(22px,calc((100% - 1120px)/2));box-shadow:0 5px 22px #071a3526}
+.logo{display:flex;align-items:center;gap:9px;font:900 25px Manrope;font-style:italic;letter-spacing:-1.5px}.logo .p{font-style:normal;color:#c6ccd5;font-weight:900}.logo .i{color:#f12640}.top-actions{display:flex;align-items:center;gap:18px}.top-actions button{border:0;background:transparent;color:#fff;font-size:21px;position:relative}.dot{position:absolute;right:0;top:1px;width:7px;height:7px;background:var(--red);border-radius:50%}
+.page{max-width:1040px;margin:26px auto 70px;padding:0 18px}
+.profile-card{background:white;border:1px solid var(--line);border-radius:17px;overflow:hidden;box-shadow:0 14px 42px #071a350c}
+.cover{height:230px;position:relative;background:#102d53 url("https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1800&q=90") center 53%/cover no-repeat}
+.cover:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#071a3570,#071a3510 70%,#071a3535)}
+.cover-tools{position:absolute;z-index:1;right:18px;top:16px;display:flex;gap:8px}.cover-tools button{border:1px solid #ffffff75;background:#071a3580;color:#fff;border-radius:8px;padding:8px 11px;font-size:11px;font-weight:700;backdrop-filter:blur(8px)}
+.identity{text-align:center;padding:0 26px 23px}
+.avatar-wrap{width:142px;height:142px;margin:-76px auto 12px;position:relative;z-index:2;padding:5px;border-radius:50%;background:#fff;box-shadow:0 7px 24px #071a3528}
+.avatar{width:100%;height:100%;object-fit:cover;border-radius:50%;border:3px solid #fff;background:#dbe2eb}
+.verified{display:inline-flex;align-items:center;gap:5px;color:var(--green);font-size:11px;font-weight:800;margin:1px 0 6px}
+h1{font:900 27px/1.2 Manrope;letter-spacing:-.8px;margin:0;color:var(--navy)}
+.handle{font-size:12px;color:#8490a0;margin-top:3px}
+.bio{max-width:520px;margin:12px auto 0;color:#5d6a7a;font-size:13px}
+.location{display:flex;justify-content:center;gap:7px;align-items:center;margin-top:9px;color:#758193;font-size:11px}
+.identity-actions{display:flex;justify-content:center;gap:9px;margin-top:17px;flex-wrap:wrap}
+.btn{border:0;border-radius:8px;padding:11px 19px;font-size:11px;font-weight:800;transition:.18s}
+.btn:hover{transform:translateY(-1px)}.primary{background:var(--navy);color:#fff}.secondary{background:#fff;border:1px solid #dce2e9;color:var(--navy)}.accent{background:var(--red);color:#fff}
+.stats{display:flex;justify-content:center;gap:0;max-width:520px;margin:23px auto 0;border-top:1px solid var(--line);padding-top:18px}
+.stat{flex:1;padding:0 16px;border-right:1px solid var(--line)}.stat:last-child{border:0}.stat strong{display:block;font:900 20px Manrope;color:var(--navy)}.stat span{font-size:10px;color:#8390a0}
+.tabs{display:flex;align-items:center;gap:0;border-top:1px solid var(--line);padding:0 24px;overflow:auto;scrollbar-width:none}
+.tab{white-space:nowrap;border:0;background:none;color:#788596;padding:17px 18px 15px;font-size:12px;font-weight:800;border-bottom:3px solid transparent}
+.tab.active{color:var(--navy);border-color:var(--red)}
+.content{padding:23px;background:#fff}.section-title{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px}.section-title h2{font:900 17px Manrope;color:var(--navy);margin:0}.section-title span{font-size:10px;color:#8793a2}
+.vehicle-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}
+.vehicle{border:1px solid var(--line);border-radius:12px;overflow:hidden;background:white}
+.vehicle-photo{height:145px;position:relative;background:#e8edf2}.vehicle-photo img{width:100%;height:100%;object-fit:cover}.vehicle-badge{position:absolute;left:10px;top:10px;background:#fff;color:var(--green);padding:5px 8px;border-radius:6px;font-size:9px;font-weight:900;box-shadow:0 2px 8px #0002}
+.vehicle-info{padding:12px 13px}.vehicle-info h3{font:800 14px Manrope;margin:0 0 4px;color:var(--navy)}.vehicle-info p{margin:0;color:#788596;font-size:10px}.vehicle-actions{display:flex;gap:7px;margin-top:11px}.vehicle-actions button{flex:1}
+.add-vehicle{border:1px dashed #bfc9d5;border-radius:12px;min-height:205px;background:#fafbfd;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#6e7c8e;gap:8px}.add-vehicle strong{font:800 12px Manrope;color:var(--navy)}.plus{width:38px;height:38px;border-radius:50%;display:grid;place-items:center;background:#edf2f7;color:var(--navy);font-size:22px}
+.lower-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:14px;margin-top:20px}
+.info-box{border:1px solid var(--line);border-radius:12px;padding:15px;background:#fff}.info-box h3{font:900 14px Manrope;color:var(--navy);margin:0 0 12px}
+.activity{display:flex;align-items:center;gap:11px;padding:11px 0;border-top:1px solid #eef1f4}.activity:first-of-type{border:0;padding-top:0}.activity-icon{width:38px;height:38px;border-radius:10px;background:#edf2f8;color:var(--navy);display:grid;place-items:center;font-size:17px;flex:none}.activity b{display:block;font-size:11px}.activity small{display:block;color:#8994a2;font-size:9px;margin-top:2px}.activity time{margin-left:auto;color:#9aa3ae;font-size:9px;white-space:nowrap}
+.privacy{display:flex;gap:10px;align-items:flex-start;padding:12px;border-radius:10px;background:#f3f6fa;color:#68778a;font-size:10px;line-height:1.5}.privacy b{display:block;color:var(--navy);margin-bottom:2px}
+.empty{padding:26px;text-align:center;color:#8793a2;font-size:11px;background:#fafbfd;border:1px dashed #d7dfe8;border-radius:10px}
+.footer{max-width:1040px;margin:0 auto 25px;padding:0 18px;color:#9aa4b1;font-size:10px;text-align:center}
+.toast{position:fixed;bottom:22px;left:50%;transform:translateX(-50%);background:var(--navy);color:white;padding:11px 16px;border-radius:9px;font-size:11px;display:none;z-index:10}.toast.show{display:block}
+@media(max-width:650px){.topbar{height:58px;padding:0 16px}.logo{font-size:22px}.page{margin:12px auto 40px;padding:0 10px}.profile-card{border-radius:13px}.cover{height:175px}.cover-tools{right:10px;top:10px}.cover-tools button{font-size:9px;padding:7px 8px}.identity{padding:0 14px 18px}.avatar-wrap{width:118px;height:118px;margin-top:-62px;margin-bottom:9px}h1{font-size:23px}.bio{font-size:12px}.stats{margin-top:18px;padding-top:14px}.stat{padding:0 7px}.stat strong{font-size:18px}.stat span{font-size:9px}.tabs{padding:0 5px}.tab{padding:14px 13px 12px;font-size:11px}.content{padding:16px 12px}.vehicle-grid{grid-template-columns:1fr 1fr;gap:8px}.vehicle-photo{height:105px}.vehicle-info{padding:9px}.vehicle-info h3{font-size:11px}.vehicle-info p{font-size:9px}.vehicle-actions{flex-direction:column}.add-vehicle{min-height:174px}.lower-grid{grid-template-columns:1fr;gap:10px}.section-title h2{font-size:15px}}
+</style>
+</head>
+<body>
+<header class="topbar">
+<a class="logo" href="index.html" aria-label="PIETZI inicio"><span class="p">P</span>ietz<span class="i">i</span></a>
+<div class="top-actions"><button aria-label="Buscar" onclick="notify('Búsqueda de PIETZI')">⌕</button><button aria-label="Notificaciones" onclick="notify('No tienes notificaciones nuevas')">♧<i class="dot"></i></button></div>
+</header>
+<main class="page">
+<section class="profile-card">
+<div class="cover" role="img" aria-label="Fotografía de portada automotriz">
+<div class="cover-tools"><button onclick="notify('La edición de portada estará disponible al conectar tu cuenta.')">✎ Cambiar portada</button></div>
+</div>
+<div class="identity">
+<div class="avatar-wrap"><img class="avatar" src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=420&q=90" alt="Foto de perfil de Carlos Martínez"></div>
+<div class="verified">✦ CUENTA VERIFICADA</div>
+<h1>Carlos Martínez</h1>
+<div class="handle">@carlos.martinez</div>
+<p class="bio">Apasionado por los autos. Aquí comparto experiencias, sigo a expertos y encuentro los repuestos adecuados para mis vehículos.</p>
+<div class="location">⌖ Tegucigalpa, Honduras <span>·</span> Miembro desde 2026</div>
+<div class="identity-actions">
+<button class="btn primary" onclick="notify('Editar perfil: conecta el formulario de cuenta.')">✎ Editar perfil</button>
+<button class="btn secondary" onclick="notify('Configuración de privacidad')">⚙ Configuración</button>
+</div>
+<div class="stats">
+<div class="stat"><strong>18</strong><span>Publicaciones</span></div>
+<div class="stat"><strong>246</strong><span>Seguidores</span></div>
+<div class="stat"><strong>182</strong><span>Siguiendo</span></div>
+</div>
+</div>
+<nav class="tabs" aria-label="Secciones del perfil">
+<button class="tab active" data-tab="activity">Actividad</button>
+<button class="tab" data-tab="garage">Mi Garaje</button>
+<button class="tab" data-tab="quotes">Cotizaciones</button>
+<button class="tab" data-tab="saved">Favoritos</button>
+</nav>
+<div class="content">
+<section class="tab-panel" id="activity">
+<div class="section-title"><h2>Tu actividad</h2><span>Lo más reciente de tu cuenta</span></div>
+<div class="lower-grid" style="margin-top:0">
+<div class="info-box"><h3>Actividad reciente</h3>
+<div class="activity"><div class="activity-icon">⇄</div><div><b>Cotización recibida</b><small>Pastillas de freno · Honda CR-V 2018</small></div><time>Hoy</time></div>
+<div class="activity"><div class="activity-icon">♡</div><div><b>Repuesto guardado</b><small>Discos de freno delanteros</small></div><time>Ayer</time></div>
+<div class="activity"><div class="activity-icon">◎</div><div><b>Sigues a un experto</b><small>Mecánica y diagnóstico automotriz</small></div><time>12 dic.</time></div>
+</div>
+<div class="info-box"><h3>Tu espacio PIETZI</h3><div class="privacy"><span style="font-size:19px">♙</span><div><b>Tu información, bajo tu control</b>Los datos completos de VIN y número de motor de tus vehículos son privados. Solo se comparten cuando tú lo autorizas.</div></div><div style="height:10px"></div><div class="privacy"><span style="font-size:19px">✓</span><div><b>Perfil verificado</b>Tu cuenta verificada puede solicitar cotizaciones en vivo y recibir ofertas de comercios pertinentes.</div></div></div>
+</div>
+</section>
+<section class="tab-panel" id="garage" hidden>
+<div class="section-title"><h2>Mi Garaje</h2><span>Vehículos registrados en tu cuenta</span></div>
+<div class="vehicle-grid">
+<article class="vehicle"><div class="vehicle-photo"><img src="https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?auto=format&fit=crop&w=700&q=85" alt="Honda CR-V blanca"><span class="vehicle-badge">Principal</span></div><div class="vehicle-info"><h3>Honda CR-V 2018</h3><p>Touring · 1.5 Turbo · Datos técnicos guardados</p><div class="vehicle-actions"><button class="btn secondary" onclick="notify('Ficha del vehículo')">Ver ficha</button><button class="btn primary" onclick="notify('Se usará este vehículo en tu cotización')">Cotizar pieza</button></div></div></article>
+<article class="vehicle"><div class="vehicle-photo"><img src="https://images.unsplash.com/photo-1590362891991-f776e747a588?auto=format&fit=crop&w=700&q=85" alt="Toyota Corolla"><span class="vehicle-badge">Registrado</span></div><div class="vehicle-info"><h3>Toyota Corolla 2016</h3><p>Versión y datos técnicos guardados</p><div class="vehicle-actions"><button class="btn secondary" onclick="notify('Ficha del vehículo')">Ver ficha</button><button class="btn primary" onclick="notify('Se usará este vehículo en tu cotización')">Cotizar pieza</button></div></div></article>
+<button class="add-vehicle" onclick="notify('Formulario para registrar vehículo')"><span class="plus">＋</span><strong>Agregar vehículo</strong><span style="font-size:10px">Añade otro auto a tu garaje</span></button>
+</div>
+</section>
+<section class="tab-panel" id="quotes" hidden>
+<div class="section-title"><h2>Mis cotizaciones</h2><span>Solicitudes y ofertas recibidas</span></div>
+<div class="info-box"><div class="activity"><div class="activity-icon">⇄</div><div><b>Pastillas de freno · Honda CR-V 2018</b><small>3 ofertas recibidas · Comparar precios, garantía y entrega</small></div><button class="btn primary" onclick="notify('Comparador de ofertas')">Ver ofertas</button></div><div class="activity"><div class="activity-icon">◷</div><div><b>Alternador · Honda CR-V 2018</b><small>Solicitud en revisión</small></div><span style="margin-left:auto;color:#a27625;font-size:9px">Pendiente</span></div></div>
+</section>
+<section class="tab-panel" id="saved" hidden>
+<div class="section-title"><h2>Repuestos favoritos</h2><span>Elementos que guardaste</span></div>
+<div class="vehicle-grid">
+<article class="vehicle"><div class="vehicle-photo"><img src="https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?auto=format&fit=crop&w=700&q=85" alt="Repuesto automotriz"></div><div class="vehicle-info"><h3>Alternador compatible</h3><p>Guardado para revisar disponibilidad</p></div></article>
+<article class="vehicle"><div class="vehicle-photo"><img src="https://images.unsplash.com/photo-1600705722907-6e7a8f7f6e2c?auto=format&fit=crop&w=700&q=85" alt="Discos de freno"></div><div class="vehicle-info"><h3>Discos de freno delanteros</h3><p>Guardado en favoritos</p></div></article>
+</div>
+</section>
+</div>
+</section>
+</main>
+<footer class="footer">PIETZI · Tu mundo automotriz, conectado.</footer>
+<div class="toast" id="toast"></div>
+<script>
+const tabs=[...document.querySelectorAll('.tab')];tabs.forEach(t=>t.addEventListener('click',()=>{tabs.forEach(x=>x.classList.toggle('active',x===t));document.querySelectorAll('.tab-panel').forEach(p=>p.hidden=p.id!==t.dataset.tab)}));
+let timer;function notify(message){const el=document.getElementById('toast');el.textContent=message;el.classList.add('show');clearTimeout(timer);timer=setTimeout(()=>el.classList.remove('show'),2400)}
+</script>
+</body>
+</html>
