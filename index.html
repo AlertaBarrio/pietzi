@@ -1436,6 +1436,69 @@ header .notification-button .dot{width:8px!important;height:8px!important;right:
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation-duration:.01ms!important;transition-duration:.01ms!important}}
 
+
+/* PIETZI MOBILE FINAL FIX — logo, compact highlights and button hierarchy */
+header{background:#fff!important}
+header .nav .brand{
+  display:flex!important;align-items:center!important;justify-content:flex-start!important;
+  flex:0 0 178px!important;width:178px!important;min-width:178px!important;
+  height:60px!important;padding:4px 7px!important;border-radius:9px!important;
+  background:#10294D!important;overflow:hidden!important;
+}
+header .nav .brand img{
+  display:block!important;visibility:visible!important;opacity:1!important;
+  width:100%!important;height:100%!important;max-width:100%!important;max-height:100%!important;
+  object-fit:contain!important;object-position:center!important;background:transparent!important;
+}
+header .nav .notification-button{background:#10294D!important;color:#fff!important}
+header .nav .notification-button svg{display:block!important;stroke:currentColor!important;fill:none!important}
+.search-line button{
+  background:#E50920!important;color:#fff!important;border:0!important;
+  border-radius:8px!important;box-shadow:none!important;
+}
+.quote-shortcut,.live-quote,.quote-strip,.market-feature .btn,.quote-submit,
+.quote-banner .btn,.seller .btn,.modal .quote-submit{
+  background:#10294D!important;color:#fff!important;box-shadow:none!important;
+}
+button.btn.red,.btn.red,.primary-cta,.long-action{
+  background:#10294D!important;color:#fff!important;box-shadow:none!important;
+}
+@media(max-width:650px){
+ header{height:66px!important;min-height:66px!important;background:#fff!important}
+ header .wrap.nav{height:66px!important;min-height:66px!important;display:flex!important;align-items:center!important;justify-content:space-between!important;padding:0 13px!important}
+ header .nav .brand{flex:0 0 154px!important;width:154px!important;min-width:154px!important;height:49px!important;padding:3px 6px!important;border-radius:7px!important}
+ header .nav .brand img{width:100%!important;height:100%!important;max-height:none!important;object-fit:contain!important}
+ header .notification-button{width:40px!important;height:40px!important;flex:0 0 40px!important}
+ .quote-shortcut{background:#10294D!important;color:#fff!important;height:48px!important;border-radius:10px!important}
+ .quote-shortcut span{color:#d8e0ea!important}
+ .search-line button{height:36px!important;padding:0 13px!important;font-size:11px!important;background:#E50920!important}
+ #reels.reel-wall{
+  display:flex!important;flex-direction:row!important;flex-wrap:nowrap!important;
+  align-items:stretch!important;justify-content:flex-start!important;
+  gap:8px!important;padding:2px 0 10px!important;margin:0!important;
+  width:100%!important;overflow-x:auto!important;overflow-y:hidden!important;
+  scroll-snap-type:x mandatory!important;scrollbar-width:none!important;
+ }
+ #reels.reel-wall::-webkit-scrollbar{display:none!important}
+ #reels.reel-wall > button.vertical-reel,
+ #reels.reel-wall > .vertical-reel{
+  display:block!important;position:relative!important;box-sizing:border-box!important;
+  flex:0 0 116px!important;width:116px!important;min-width:116px!important;max-width:116px!important;
+  height:156px!important;min-height:156px!important;max-height:156px!important;
+  aspect-ratio:auto!important;border-radius:11px!important;overflow:hidden!important;
+  scroll-snap-align:start!important;padding:0!important;
+ }
+ #reels.reel-wall > .vertical-reel img{
+  position:absolute!important;inset:0!important;width:100%!important;height:100%!important;
+  object-fit:cover!important;
+ }
+ #reels.reel-wall > .vertical-reel .reel-badge{top:7px!important;left:7px!important;padding:5px 7px!important;font-size:7px!important}
+ #reels.reel-wall > .vertical-reel .reel-play{width:25px!important;height:25px!important;font-size:9px!important}
+ #reels.reel-wall > .vertical-reel .reel-info{left:7px!important;right:7px!important;bottom:7px!important}
+ #reels.reel-wall > .vertical-reel .reel-info b{font-size:9px!important;line-height:1.2!important}
+ #reels.reel-wall > .vertical-reel .reel-info small{font-size:7px!important}
+}
+
 </style>
 <body>
 <header><div class="wrap nav"><a class="brand" href="#inicio" aria-label="PIETZI"><img src="assets/pietzi-logo-transparent.webp" alt="PIETZI"></a><div class="right"><button class="notification-button" aria-label="Notificaciones" onclick="toast('Notificaciones PIETZI')"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9M10 21h4"/></svg><i class="dot"></i></button></div></div></header>
@@ -1446,7 +1509,7 @@ header .notification-button .dot{width:8px!important;height:8px!important;right:
 <a class="photo-category" href="#buscador"><img src="https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?auto=format&fit=crop&w=520&q=90" alt="Componentes de motor"><b>Motor</b></a>
 <a class="photo-category" href="#buscador"><img src="https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?auto=format&fit=crop&w=520&q=90" alt="Sistema de frenos"><b>Frenos</b></a>
 <a class="photo-category" href="#buscador"><img src="https://images.unsplash.com/photo-1486006920555-c77dcf18193c?auto=format&fit=crop&w=520&q=90" alt="Suspensión automotriz"><b>Suspensión</b></a>
-<a class="photo-category" href="#buscador"><img src="https://images.unsplash.com/photo-1487754180451-c456f405d72b?auto=format&fit=crop&w=520&q=90" alt="Componentes de transmisión"><b>Transmisión</b></a>
+<a class="photo-category" href="#buscador"><img src="https://images.unsplash.com/photo-1486006920555-c77dcf18193c?auto=format&fit=crop&w=520&q=90" alt="Componentes de transmisión"><b>Transmisión</b></a>
 <a class="photo-category" href="#buscador"><img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=520&q=90" alt="Sistema eléctrico y carrocería"><b>Eléctrico</b></a>
 <a class="photo-category" href="#buscador"><img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=520&q=90" alt="Vehículo y accesorios"><b>Accesorios</b></a>
 <a class="photo-category" href="#buscador"><img src="https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?auto=format&fit=crop&w=520&q=90" alt="Lubricación y filtros"><b>Lubricantes y filtros</b></a>
